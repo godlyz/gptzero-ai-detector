@@ -132,8 +132,8 @@ export function AIDetectorTool({ ui, showSamples = true }: { ui: UiStrings; show
               <button type="button" className="aid-secondary" onClick={stop}>{ui.stop}</button>
             </div>
           ) : (
-            <button type="button" className="ss-primary aid-detect" onClick={run} aria-disabled={empty || overLimit ? "true" : undefined} data-jtbd-action data-demo-run>
-              {empty && !overLimit ? ui.pasteFirst : overLimit ? fmt(ui.errorTooLong, { max: 20000 }) : ui.detect}
+            <button type="button" className="ss-primary aid-detect" onClick={run} aria-disabled={overLimit ? "true" : undefined} data-jtbd-action data-demo-run>
+              {overLimit ? fmt(ui.errorTooLong, { max: 20000 }) : ui.detect}
             </button>
           )}
           {overLimit && state !== "working" ? <p className="aid-hint" role="alert">{fmt(ui.errorTooLong, { max: 20000 })}</p> : null}
