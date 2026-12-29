@@ -114,7 +114,7 @@ export function AIDetectorTool({ ui, showSamples = true }: { ui: UiStrings; show
             <label htmlFor="tool-text">{ui.textLabel}</label>
             <span className="aid-count">{fmt(ui.wordCount, { count: words })}</span>
           </div>
-          <textarea id="tool-text" data-tool-input="text" name="text" value={text} placeholder={ui.textPlaceholder}
+          <textarea id="tool-text" data-tool-input="source" name="text" value={text} placeholder={ui.textPlaceholder}
             spellCheck={false} lang="en" rows={9} onChange={(event) => { setText(event.target.value); setPrevious(null); setResult(null); setFailure(null); }} />
           <div className="aid-input-foot">
             <button type="button" className="aid-quiet" onClick={clear} aria-disabled={empty || state === "working"}>{ui.clear}</button>
@@ -141,7 +141,7 @@ export function AIDetectorTool({ ui, showSamples = true }: { ui: UiStrings; show
         <div className="aid-result">
           {state === "error" && failure ? (
             <div className="aid-error" role="alert">
-              <strong>{failure.kind === "load" || failure.kind === "script" ? ui.errorLoadTitle : failure.kind === "stopped" ? ui.errorStopped : failure.kind === "empty" ? ui.errorEmpty : failure.kind === "too_long" ? fmt(ui.errorTooLong, { max: 20000 }) : ui.errorRunTitle}</strong>
+              <strong>{failure.kind === "load" || failure.kind === "script" ? ui.errorLoadTitle : failure.kind === "stopped" ? ui.errorStopped : failure.kind === "empty" ? ui.pasteFirst : failure.kind === "too_long" ? fmt(ui.errorTooLong, { max: 20000 }) : ui.errorRunTitle}</strong>
               {failure.kind === "load" || failure.kind === "script" ? <p>{failure.kind === "script" ? `${ui.errorScript}. ${ui.errorLoadBody}` : ui.errorLoadBody}</p> : failure.kind === "run" ? <p>{ui.errorRunBody}</p> : null}
               {failure.kind === "load" || failure.kind === "script" || failure.kind === "run" ? <button type="button" className="aid-secondary" onClick={run}>{ui.tryAgain}</button> : null}
             </div>
