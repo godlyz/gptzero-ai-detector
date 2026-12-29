@@ -7,42 +7,27 @@
     {
       "label": "Choose Pro",
       "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "pro",
-      "provider": "stripe"
+      "primary": true
     },
     {
       "label": "Choose Pro yearly",
       "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro-yearly",
-      "provider": "stripe"
+      "primary": false
     },
     {
       "label": "Choose Studio",
       "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "studio",
-      "provider": "stripe"
+      "primary": false
     },
     {
       "label": "Choose Studio yearly",
       "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "studio-yearly",
-      "provider": "stripe"
+      "primary": false
     },
     {
       "label": "Buy Report Pack",
       "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "report-pack",
-      "provider": "stripe"
+      "primary": false
     }
   ],
   "sections": [

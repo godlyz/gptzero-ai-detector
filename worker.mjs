@@ -196,12 +196,55 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+import { handleSiteApi, publicReport } from "./backend/site-api.mjs";
+import { handlePay } from "./backend/pay.mjs";
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
+import { reportPage, notFoundResponse } from "./backend/pages.mjs";
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+
+    // Shipsite sign-in kit first (owner-accounts.md); it answers only when its bridge is bound.
+    const url = new URL(request.url);
+    if (url.pathname.startsWith("/api/auth/")) {
+      const authed = await handleShipsiteAuth(request, env);
+      if (authed) return authed;
+    }
+
+  // ---- Site API (backend/site-api.mjs): scans, reports, batch, contact, pay status ----
+  if (url.pathname === "/api/_site/events" && request.method === "POST") {
+    // Aggregate-only events: no identifiers are kept.
+    try {
+      const body = await request.json();
+      if (!body || typeof body.name !== "string" || body.name.length > 80) return new Response("bad_request", { status: 400 });
+      if (env.DB) await env.DB.prepare("INSERT INTO site_events (name, path, props, created_at) VALUES (?, ?, ?, ?)")
+        .bind(body.name, String(body.path || url.pathname).slice(0, 200), JSON.stringify(body.props || {}).slice(0, 4000), new Date().toISOString()).run();
+      return new Response(null, { status: 204 });
+    } catch {
+      return new Response("bad_request", { status: 400 });
+    }
+  }
+  if (url.pathname.startsWith("/api/scans") || url.pathname.startsWith("/api/reports") || url.pathname === "/api/batch" || url.pathname === "/api/_site/contact" || (url.pathname.startsWith("/api/auth/") && !url.pathname.includes("/google/"))) {
+    return handleSiteApi(request, env, url.pathname);
+  }
+  if (url.pathname.startsWith("/api/auth/")) {
+    const auth = await handleShipsiteAuth(request, env);
+    if (auth) return auth;
+    return handleSiteApi(request, env, url.pathname);
+  }
+  if (/^\/api\/pay\/(checkout|return|webhook|plan|portal|status)?$/.test(url.pathname) && url.pathname !== "/api/pay/") {
+    return handlePay(request, env);
+  }
+  if (url.pathname === "/r/" || (url.pathname.startsWith("/r/") && url.pathname.length > 3 && !url.pathname.slice(3).includes("/"))) {
+    const slug = url.pathname.slice(3).replace(/\/$/, "");
+    const report = await publicReport(env, slug);
+    if (!report) return notFoundResponse(env, url);
+    return new Response(reportPage(report, slug), { headers: { "content-type": "text/html; charset=utf-8" } });
+  }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

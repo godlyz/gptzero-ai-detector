@@ -1,44 +1,25 @@
 {
-  "title": "AI Detector Cookie Policy",
-  "description": "Which cookies AI Detector sets: only what a signed-in session and checkout need. No advertising cookies, and the free checker works with cookies blocked.",
-  "h1": "AI Detector cookie policy",
-  "heroText": "A cookie is a small file a site stores in your browser to recognise it later. AI Detector sets as few as possible, and the free checker works with all cookies blocked.",
-  "ctas": [
-    {
-      "label": "Run the free checker",
-      "href": "/",
-      "primary": true
-    }
-  ],
+  "title": "Cookie Policy — AI Detector",
+  "description": "Cookie Policy for AI Detector: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for AI Detector. Practices change only after this page is updated.",
+  "ctas": [],
   "sections": [
     {
-      "id": "cookies-set",
-      "title": "Cookies this site sets",
-      "body": "Only cookies that keep you signed in and a purchase on track are used.",
-      "items": [
-        {
-          "title": "Session",
-          "body": "Keeps you signed in to your account after you sign in. Blocking it means signing in again on each page."
-        },
-        {
-          "title": "Checkout",
-          "body": "Remembers which plan you are buying while the payment is completed. Blocking it means a purchase cannot finish."
-        }
-      ]
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "not-set",
-      "title": "Cookies this site does not set",
-      "body": "There is no advertising cookie and no third-party tracker on the free checker."
-    },
-    {
-      "id": "your-choices",
-      "title": "Your choices",
-      "body": "You can block or delete cookies in your browser settings at any time. How account data is stored is covered in the [privacy policy](/privacy/)."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage"
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-29"
   }
 }
