@@ -19,40 +19,26 @@
     {
       "id": "what-is-gptzero",
       "title": "What GPTZero is",
-      "body": "GPTZero is an AI writing detector that scores a text for how likely it was written by a chatbot such as ChatGPT. It was designed with classrooms in mind and has since added tools for teams and developers.",
+      "body": "GPTZero is an AI detector made by a company of the same name, launched in 2022 and used mostly by teachers and editors. It takes pasted text, Word, PDF and image files, scores each on GPTZero's servers and highlights the sentences it thinks were generated. Its free plan is capped; the paid plans are built around class sets of essays.",
       "items": [
         {
-          "title": "Sentence by sentence",
-          "body": "Its classifier gives every sentence a probability and highlights it, so a teacher can see which passages look machine-written rather than only a single number for the whole document."
+          "title": "Who made it",
+          "body": "GPTZero Technology Inc., a company founded in Princeton, not OpenAI or any model maker."
         },
         {
-          "title": "Three outcomes",
-          "body": "A text is classed as written entirely by a human, entirely by AI, or mixed. The mixed class exists because many real documents are drafted by a person and then partly reworded by a model."
+          "title": "What it scores",
+          "body": "An overall probability that a text is machine-written, plus a sentence-by-sentence highlight."
         },
         {
-          "title": "Confidence levels",
-          "body": "Each result also carries a confidence category: uncertain, moderately confident or highly confident. It tells you how much weight the model places on its own guess ([GPTZero's technology page](https://gptzero.me/technology), read 2026-12-29)."
-        },
-        {
-          "title": "Perplexity and burstiness",
-          "body": "Older versions explained the score with perplexity, how predictable the wording is, and burstiness, how much sentence length varies. Human writing tends to be less predictable and more uneven; model output reads more even. The current version uses a deep-learning model trained on human and AI text instead."
+          "title": "Who it is for",
+          "body": "Teachers marking a class, editors checking submissions and publishers screening copy."
         }
       ]
     },
     {
       "id": "free-plan-limits",
-      "title": "Free plan limits",
-      "body": "GPTZero's free plan is enough for a short essay now and then. These are the limits as its [pricing page](https://gptzero.me/pricing) states them, read 2026-12-29.",
-      "items": [
-        {
-          "title": "Longer texts",
-          "body": "A document over 10,000 characters will not fit in one free scan. Splitting it into parts works, but each part gets its own score instead of one score for the whole."
-        },
-        {
-          "title": "Paid plans",
-          "body": "GPTZero sells several paid plans that raise the monthly words and the batch size. Their prices change often, so read them on its pricing page before comparing them with the [plans here](/pricing/)."
-        }
-      ],
+      "title": "GPTZero's free plan",
+      "body": "The free plan is generous enough for one essay but stops there: a monthly word allowance, a character cap per scan and a small batch limit. The numbers below are from GPTZero's own pricing page, checked on the date shown.",
       "table": {
         "caption": "What GPTZero's free plan includes",
         "columns": [
@@ -131,47 +117,31 @@
     },
     {
       "id": "how-to-use",
-      "title": "How to use it",
-      "body": "A scan takes a minute. The reading of the result takes a little longer, because the highlights matter more than the headline percentage.",
-      "items": [
-        {
-          "title": "The same check here",
-          "body": "Paste English text into the [checker on the home page](/) and read the sentence highlights and overall AI probability. The scan runs in your browser, so the text is not uploaded, and there is no sign-up."
-        }
-      ],
+      "title": "Checking a text here",
+      "body": "Paste the text into the box on the home page and press Detect AI. The checker runs in the browser, so the text is not uploaded: the first run downloads the model, about 500 MB, and after that a 2,000-word essay scores in a few seconds. Two sample texts sit above the box for trying it without pasting anything, and Clear and Undo put your own text back after a sample.",
       "steps": [
         {
-          "title": "Add your text",
-          "body": "Paste the text into the box or upload a Word, PDF or image file. GPTZero accepts up to 50 files at once on paid plans."
+          "title": "Paste the text",
+          "body": "Up to 5,000 words of English. A counter under the box shows how much is left."
         },
         {
-          "title": "Start the scan",
-          "body": "Run the basic scan first. It returns an overall percentage and highlights each sentence by how likely it is AI-written."
+          "title": "Press Detect AI",
+          "body": "The first run loads the model; a bar shows its progress and the same button becomes Stop."
         },
         {
-          "title": "Read the highlights",
-          "body": "Look at where the flagged sentences fall. A block of highlighted text in the middle of otherwise human writing usually marks a pasted passage or a rewritten section."
+          "title": "Read the result",
+          "body": "One overall AI probability, with each sentence coloured as likely AI, mixed or likely human."
         },
         {
-          "title": "Check the confidence",
-          "body": "Read the confidence label beside the result before acting on it. A low-confidence score deserves a second look, not a conclusion."
+          "title": "Keep it",
+          "body": "Download the report as a text file, or copy the marked text to the clipboard."
         }
       ]
     },
     {
       "id": "gptzero-vs-this-tool",
-      "title": "GPTZero and this tool side by side",
-      "body": "GPTZero is the fuller product; the checker here is the lighter one. The rows below show where that difference matters.",
-      "items": [
-        {
-          "title": "Choose GPTZero when",
-          "body": "You have many files, need a language other than English, or want plagiarism checks and source finding in the same place."
-        },
-        {
-          "title": "Choose this site when",
-          "body": "You have one paragraph or essay in English, want a result now, and would rather the text stayed on your device. If you need more, the [pricing page](/pricing/) lists the paid plans."
-        }
-      ],
+      "title": "GPTZero and this checker",
+      "body": "The two tools answer the same question with different trade-offs. GPTZero handles files and class sets and scores on its servers; this checker takes pasted English only but never sends the text anywhere, and its free use has no monthly allowance.",
       "table": {
         "caption": "GPTZero compared with the free AI detector on this site",
         "columns": [
@@ -238,53 +208,53 @@
     },
     {
       "id": "false-positives",
-      "title": "False positives",
-      "body": "A false positive is a detector flagging writing a person did as AI. It happens to every detector, and it is the reason a score should start a conversation rather than end one.",
+      "title": "Reading a score",
+      "body": "No detector, GPTZero included, can prove who wrote a text. A high score means the model found patterns it associates with generated writing; a low one means it did not. Both tools mark formal, list-like human writing as more AI-like and miss lightly edited output from a newer model, so a score is a reason to read the passage again, not a verdict.",
       "items": [
         {
-          "title": "GPTZero's own figure",
-          "body": "GPTZero says its current model keeps the false positive rate below 0.03%, about 1 in 4,000 human texts, measured on its own test set ([GPTZero's technology page](https://gptzero.me/technology), read 2026-12-29)."
+          "title": "Use it as a signal",
+          "body": "Read the sentences marked likely AI and decide whether they read as the writer's own."
         },
         {
-          "title": "What raises the risk",
-          "body": "Short texts, formulaic writing such as legal or technical boilerplate, and writing by people who are careful with grammar can all read as even and predictable. That is the perplexity effect: tidy prose looks machine-like."
+          "title": "Check a second text",
+          "body": "A piece known to be by the same writer gives a baseline to compare the score against."
         },
         {
-          "title": "What to do with a flag",
-          "body": "Ask the writer for an earlier draft or their notes. A flagged passage with a visible editing history is weak evidence; a flagged passage with no history deserves a closer read."
+          "title": "Never go by the number alone",
+          "body": "A detector's probability is not evidence of misconduct on its own, and most schools treat it that way."
         }
       ]
     },
     {
       "id": "closing",
-      "title": "Run a check now",
-      "body": "If GPTZero is more than you need, the checker here gives you an answer in the time it takes to paste."
+      "title": "Check a text now",
+      "body": "The checker is free, needs no account and runs in your browser. Paste an essay on the [home page](/#tool) and read its score in seconds."
     }
   ],
   "faq": [
     {
       "question": "Is GPTZero made by OpenAI?",
-      "answer": "No. OpenAI makes ChatGPT; GPTZero is a separate company that builds detectors for text written by chatbots such as ChatGPT, Gemini and Llama. Naming those models describes what it looks for, not any partnership."
+      "answer": "No. GPTZero is a separate company and its detector is not built by OpenAI, Anthropic or any of the model makers. The name comes from the GPT family of models it was first trained to spot."
     },
     {
       "question": "Why do two AI detectors give different scores for the same text?",
-      "answer": "Each detector uses its own model, trained on its own set of human and AI writing, and weighs sentences differently. A small rewording can move one score and leave another unchanged. Treat a large gap between tools as a sign to read the text yourself."
+      "answer": "Each detector scores with its own model and its own idea of what human writing looks like, so one may call a passage 90% AI and another 40%. A detector's number is a probability from one model, not a measurement of who typed the words."
     },
     {
       "question": "Does a low AI score prove a person wrote the text?",
-      "answer": "No. A score is a hint, not a verdict. It can miss text that was heavily edited by hand after generation, and it can be wrong in the other direction too. It informs a judgement; it does not replace one."
+      "answer": "No. It shows the model did not find the patterns it associates with generated text. Lightly edited AI output can score low, and a careful human first draft can score high, so a score is one signal to read alongside the writing itself."
     },
     {
       "question": "Is this site connected to GPTZero?",
-      "answer": "No. This is an independent site run by its owner and is not affiliated with GPTZero or OpenAI. GPTZero is named here only because people comparing AI detectors ask about it. Questions go through the [contact page](/contact/)."
+      "answer": "No. This is an independent checker with its own model that runs in your browser. Nothing is sent to GPTZero, and the comparison on this page quotes GPTZero's public pricing and limits with links to its pages."
     },
     {
       "question": "Which should I use for a whole class of essays?",
-      "answer": "GPTZero. Its batch upload and team plan are built for marking many students at once. The free checker here is made for checking one text at a time."
+      "answer": "GPTZero's paid plans are built around class sets of files. For one essay at a time, or for a checker that never uploads the text, use the free one on this site; scan history, shareable reports and batch scans are on the pricing page."
     },
     {
       "question": "Can GPTZero detect text from ChatGPT, Gemini and other models?",
-      "answer": "Its technology page says the model is trained to detect output from ChatGPT, GPT-4, Google Gemini, Llama and newer models. Detection gets harder when a person rewrites the output heavily, and no detector catches everything."
+      "answer": "GPTZero, like this checker, is trained mostly on a few model families and generalises imperfectly. Text from a newer or a less common model is more likely to be missed by both, and a detector that names the exact model a text came from is guessing."
     }
   ],
   "schema": {

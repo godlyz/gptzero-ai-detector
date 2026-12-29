@@ -13,7 +13,7 @@
   "sections": [
     {
       "id": "what-to-write",
-      "title": "What to write about",
+      "title": "What to write",
       "body": "Most messages fall into one of these, and each is easier to act on with the right details attached.",
       "items": [
         {
@@ -37,16 +37,34 @@
     {
       "id": "what-to-expect",
       "title": "What to expect",
-      "body": "Messages are read in the order they arrive and answered by email. Privacy questions are covered on the [privacy page](/privacy/), and plan limits on the [pricing page](/pricing/)."
+      "body": "Messages are read in the order they arrive and answered by email, usually within two working days. The form needs a name, an address to reply to and the message itself; nothing else is required. Privacy questions are covered on the [privacy page](/privacy/), and plan limits on the [pricing page](/pricing/)."
     },
     {
       "id": "not-covered",
-      "title": "What this site cannot help with",
-      "body": "Results from other checkers cannot be reviewed, and purchases made on another site cannot be traced or refunded here."
+      "title": "What this form cannot do",
+      "body": "Results from other checkers cannot be reviewed, and purchases made on another site cannot be traced or refunded here. The checker itself is free and needs no account, so there is no sign-in problem to report: if a scan will not start, say which browser and device you used."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "ContactPage"
-  }
+  },
+  "faq": [
+    {
+      "question": "How do I report a wrong result?",
+      "answer": "Use the form on this page and paste the passage you checked, the overall probability the checker gave and what you expected instead. The model runs in your browser and stores no scan, so the text you send is the only copy the site ever sees."
+    },
+    {
+      "question": "Do you answer questions about a specific essay?",
+      "answer": "No. The checker gives a probability, and deciding what a text is remains the reader's job. If a result looks wrong, send the passage so the model can be improved, but no one here will judge a student's or a freelancer's work."
+    },
+    {
+      "question": "How long does a reply take?",
+      "answer": "Messages are answered in the order they arrive, usually within two working days. A billing question is faster to resolve when it includes the plan, the date and the amount."
+    },
+    {
+      "question": "Where do I ask about deleting data?",
+      "answer": "Here. The free checker uploads nothing, so there is usually nothing to delete; a contact message or a plan purchase is stored under the privacy policy. Send the email address the request concerns and what should be removed."
+    }
+  ]
 }
