@@ -1003,14 +1003,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in",
-      "payment_platform"
-    ]
-  },
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -1404,5 +1396,13 @@
       ]
     }
   ],
-  "footerNote": "This is an independent site run by its owner and is not affiliated with GPTZero or OpenAI. Detector scores are a signal, never proof, and should not be used on their own to judge a writer."
+  "footerNote": "This is an independent site run by its owner and is not affiliated with GPTZero or OpenAI. Detector scores are a signal, never proof, and should not be used on their own to judge a writer.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  }
 }

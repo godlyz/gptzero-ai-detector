@@ -77,8 +77,8 @@
 .aid-brand-name { white-space: normal; line-height: 1.15; }
 .aid-mark { flex: none; }
 .brand-logo { width: 30px; height: 30px; object-fit: contain; }
-.aid-header-cta { color: var(--aid-ink); background: var(--aid-accent); border-color: var(--aid-accent); }
-.aid-header-cta:hover { background: var(--aid-accent-deep); border-color: var(--aid-accent-deep); }
+.aid-header-cta { color: #fff; background: transparent; border-color: #fff; opacity: 1; }
+.aid-header-cta:hover { background: rgba(255,255,255,0.12); border-color: #fff; opacity: 1; }
 .aid-header .ss-menu-button, .aid-header button { color: #fff; border-color: rgba(255,255,255,0.5); }
 .aid-header .ss-menu-button:focus-visible { outline: 3px solid var(--aid-accent); }
 
@@ -135,6 +135,10 @@
 .aid-card { background: var(--aid-paper); border-radius: var(--radius); padding: 20px; }
 .aid-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
 .aid-table th, .aid-table td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--aid-line); }
+.aid-table thead th { min-inline-size: 7.5rem; }
+/* Comparison table (in .ss-scroll): a label column wide enough for its words; the table scrolls inside. */
+.ss-scroll table th { min-inline-size: 10rem; }
+.aid-site .ss-plan-periods, .aid-site .ss-plan-periods > label { border-radius: var(--radius-control); }
 
 /* Sections */
 .aid-section { padding: 56px 0; }
@@ -169,7 +173,7 @@
 .aid-quiet:hover { color: var(--aid-ink); background: rgba(74,15,28,0.07); }
 .aid-quiet:active { transform: translateY(1px); }
 .aid-quiet:focus-visible { outline: 3px solid var(--aid-accent); }
-.aid-quiet[aria-disabled="true"] { opacity: 0.4; cursor: not-allowed; text-decoration: none; }
+.aid-quiet[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; }
 .aid-secondary { min-height: 44px; padding: 8px 16px; border-radius: var(--radius-control); border: 2px solid var(--aid-ink); background: #fff; color: var(--aid-ink); font: inherit; font-weight: 600; cursor: pointer; }
 .aid-secondary:hover { background: var(--aid-sand); border-color: var(--aid-wine); }
 .aid-secondary:active { transform: translateY(2px); background: var(--aid-line); }
@@ -210,15 +214,16 @@
 .aid-samples { margin-top: 18px; padding-top: 14px; border-top: 2px solid var(--aid-line); }
 .aid-samples-title { margin: 0 0 8px; font-weight: 600; }
 .aid-sample-list { display: flex; flex-wrap: wrap; gap: 10px; }
-.aid-sample { display: grid; gap: 2px; text-align: left; min-height: 44px; padding: 8px 14px; border-radius: var(--radius-control); border: 2px solid var(--aid-line); background: #fff; color: var(--aid-ink); font: inherit; font-weight: 600; cursor: pointer; }
-.aid-sample:hover { border-color: var(--aid-wine); background: var(--aid-sand); }
+.aid-sample { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; text-align: left; min-height: 44px; box-sizing: border-box; align-content: center; padding: 8px 4px; border-radius: 6px; border: 0; background: none; color: var(--aid-wine); font: inherit; font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; cursor: pointer; }
+.aid-site .aid-tool .aid-sample-list > .aid-sample { display: inline-flex; inline-size: auto; width: auto; flex: 0 1 auto; max-inline-size: 22rem; }
+.aid-sample-credit { flex-basis: 100%; }
+.aid-sample:hover { color: var(--aid-ink); background: rgba(74,15,28,0.07); }
 .aid-sample:active { transform: translateY(1px); }
 .aid-sample:focus-visible { outline: 3px solid var(--aid-accent); outline-offset: 2px; }
 .aid-sample-meta { font-weight: 400; font-size: 0.8rem; color: var(--aid-muted); }
 @media (max-width: 700px) {
   .aid-outcome { grid-template-columns: 1fr; }
   .aid-gauge { width: 120px; height: 120px; }
-  .aid-sample { width: 100%; }
 }
 button.aid-detect, .ss-primary.aid-detect, .ss-hero-tool .ss-primary.aid-detect, .ss-hero-tool .ss-tool > .ss-action > .ss-primary.aid-detect { background: var(--aid-ink); color: #fff; opacity: 1; }
 button.aid-detect:hover { background: var(--aid-wine); }
