@@ -25,7 +25,7 @@ export function ReadingPage({ content, config, children, lead }: NativeRouteProp
       ))}
       {content.faq?.length ? <FaqBlock content={content} /> : null}
       <Closing
-        id="closing-section"
+        id={closing?.id ?? "closing"}
         title={closing?.title ?? content.h1}
         line={closing?.body}
         className="aid-closing"

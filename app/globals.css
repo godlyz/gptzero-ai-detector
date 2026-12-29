@@ -224,3 +224,8 @@ button.aid-detect, .ss-primary.aid-detect, .ss-hero-tool .ss-primary.aid-detect,
 button.aid-detect:hover { background: var(--aid-wine); }
 button.aid-detect[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; }
 button.aid-detect[aria-disabled="true"]:hover { background: var(--aid-ink); }
+
+/* Footer reads from the same content edge as the header and sections; painted text gets padding. */
+.aid-footer > .ss-container { grid-column: content; }
+.aid-page-head .ss-container, .ss-hero-intro { padding-inline: 0; }
+@media (max-width: 640px) { .ss-hero-intro { padding-inline: 12px; } }

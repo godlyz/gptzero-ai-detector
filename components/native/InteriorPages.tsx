@@ -30,7 +30,7 @@ export function ContactPage({ content, ...rest }: NativeRouteProps) {
           </form>
         </div>
         {topic ? (
-          <div className="aid-contact-aside">
+          <div className="aid-contact-aside" id={topic.id}>
             <h2>{topic.title}</h2>
             <p>{topic.body}</p>
             <ul>{topic.items?.map((i) => <li key={i.title}><strong>{i.title}</strong>{i.body ? <> — {i.body}</> : null}</li>)}</ul>
