@@ -1,0 +1,16 @@
+{
+  "name": "AI Detector",
+  "short_name": "AI Detector",
+  "description": "Check if English text was written by AI. Free, no sign-up, no word limit. Sentence-level highlights run in your browser, so your text is never uploaded.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#4a0f1c",
+  "theme_color": "#4a0f1c",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

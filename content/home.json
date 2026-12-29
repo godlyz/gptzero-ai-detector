@@ -1,0 +1,160 @@
+{
+  "title": "AI Detector: Free AI Checker, No Sign-Up, in Your Browser",
+  "description": "Paste English text and get an overall AI probability with every sentence marked. Free AI detector with no signup: the open-source model runs in your browser and your text is never uploaded.",
+  "h1": "Free GPTZero AI Detector Alternative, No Sign-Up",
+  "heroText": "This free ai detector takes English text you paste, scores the whole text and each sentence for how likely it is AI-generated, and returns an overall AI probability percentage with every sentence marked. It runs in your browser on your device, so your text is never uploaded, and there is no signup and no word count to watch.",
+  "ctas": [
+    {
+      "label": "See plans for saved scans and reports",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works-brief",
+      "title": "How the check works",
+      "body": "An open-source model trained on human writing and on chatbot answers loads into your browser the first time you press Detect AI (about 500 MB, so the first run takes a minute on a slow line; every later run starts at once). It reads every sentence on its own, then the whole piece. The result that appears under the button is the sentence marks first and the overall AI probability beside them, because the marks are what you can act on.",
+      "items": [
+        {
+          "title": "Each sentence is scored",
+          "body": "Every sentence gets its own likelihood and is underlined in one of three colours: likely AI, mixed, or likely human. Hover or tap a marked sentence to read its label."
+        },
+        {
+          "title": "One overall probability",
+          "body": "The sentence scores combine into a single AI probability for the full text, from 0 to 100. That is the number to read first and the one to trust least."
+        },
+        {
+          "title": "Sentence variety counts",
+          "body": "Detectors read burstiness, the mix of short and long, simple and complex sentences. Human writing tends to vary more from one sentence to the next than chatbot output does."
+        },
+        {
+          "title": "The text never leaves your device",
+          "body": "The model downloads once from Hugging Face and runs locally with WebAssembly; nothing is uploaded, and after the first load the check works offline."
+        }
+      ]
+    },
+    {
+      "id": "examples",
+      "title": "Reading a result",
+      "body": "The two sample buttons beside the box load real texts and run the real model, so you can see the marks before you paste anything of your own. Each sample can be undone: Undo restores the text you had before. The three shapes a result takes:",
+      "steps": [
+        {
+          "title": "A fully drafted essay",
+          "body": "Most sentences come back marked likely AI and the overall probability sits high. Read it as a reason to read the draft again, not as a verdict."
+        },
+        {
+          "title": "Your own notes with one AI paragraph",
+          "body": "The paragraph you did not write is marked while the rest reads as human. The overall score lands in between, which is why the sentence marks matter more than the total."
+        },
+        {
+          "title": "Text edited by hand",
+          "body": "A draft rewritten by a person gets mixed marks. Sentences that were reworked often shift toward likely human, so the marks follow the edit, not the original source."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "What the score can and cannot tell you",
+      "body": "The percentage is one signal, never proof. A peer-reviewed study in the journal Patterns found that seven commercial detectors wrongly flagged most essays by non-native English writers as AI ([Patterns, 2023](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10382961)).",
+      "items": [
+        {
+          "title": "Human text can score high",
+          "body": "Formulaic, careful or simple prose looks machine-like to every detector. A high score on writing you know is yours is a false positive, not a finding."
+        },
+        {
+          "title": "Edited AI text can score low",
+          "body": "Text heavily reworked by a person often reads as human. A low score does not prove that no AI was involved at any stage."
+        },
+        {
+          "title": "Short passages are less reliable",
+          "body": "A sentence or two gives the model little to read. Results are steadier on a paragraph or more."
+        },
+        {
+          "title": "English only",
+          "body": "The model was trained on English. Other languages give numbers you should not trust."
+        },
+        {
+          "title": "Even OpenAI gave up",
+          "body": "The maker of ChatGPT withdrew its own classifier for low accuracy ([OpenAI, 2023](https://openai.com/blog/new-ai-classifier-for-indicating-ai-written-text)). Treat every detector, this one included, with that in mind."
+        }
+      ]
+    },
+    {
+      "id": "for-frequent-checks",
+      "title": "Checking many texts",
+      "body": "The checker is free for as many single checks as you like: up to 20,000 characters of pasted English each time, no sign-up, and Download report saves the marked result as a file. Teachers, editors and writers who work through many drafts can add saved scans, batch files and shareable reports on a paid plan (coming soon; see the [pricing page](/pricing/)).",
+      "items": [
+        {
+          "title": "Saved scans",
+          "body": "Keep a record of what you checked and when, instead of re-pasting the same text."
+        },
+        {
+          "title": "Batch checks",
+          "body": "Run up to 20 files in one go on Pro, 100 on Studio, rather than pasting them one after another."
+        },
+        {
+          "title": "Shareable reports",
+          "body": "Send a link to a result so a student, client or editor sees the same marks you saw, 50 a month on Pro and 300 on Studio."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Check your text now",
+      "body": "Paste your English text in the box, press Detect AI, and read the sentence marks before the total."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this AI detector free?",
+      "answer": "Yes. Checking text is free with no sign-up and no daily count; each scan takes up to 20,000 characters. The paid plans add extras for people who check many texts: saved scans, batch files and shareable reports, compared on the [pricing page](/pricing/)."
+    },
+    {
+      "question": "Is my text uploaded or stored?",
+      "answer": "No. The check runs in your browser on your own device and the text is not sent to any server. The only download is the model itself, once, from Hugging Face. Details are in the [privacy policy](/privacy/)."
+    },
+    {
+      "question": "How accurate is the score?",
+      "answer": "This site publishes no accuracy figure of its own. The honest measure is the study above: detectors are often wrong, and wrong more often on some writers than others. Use the score to decide what to reread, not to decide what is true."
+    },
+    {
+      "question": "What does the AI probability percentage mean?",
+      "answer": "It is the model's estimate of how likely the whole text is AI-generated, from 0 to 100. It is built from the sentence scores, so a few marked sentences in mostly human text give a middling figure. The marks under each sentence tell you where that figure comes from."
+    },
+    {
+      "question": "Does it detect which tool wrote the text?",
+      "answer": "No. It says how likely a sentence is AI-generated but cannot name the model behind it or separate one chatbot from another."
+    },
+    {
+      "question": "How is this different from GPTZero?",
+      "answer": "GPTZero is a separate company, not related to this site. Its free allowance, paid plans and where this checker differs are covered in the [GPTZero guide](/gptzero/)."
+    },
+    {
+      "question": "Can a teacher rely on it to accuse a student?",
+      "answer": "No. A score alone is not evidence. It can be wrong, especially for non-native writers, so use it to start a conversation and ask for drafts or notes instead. If a result looks wrong, tell us on the [contact page](/contact/)."
+    },
+    {
+      "question": "Why does the first scan take a while?",
+      "answer": "The first press downloads the model, about 500 MB, and prepares it in your browser. A line under the button names each stage and a bar fills as it goes. Later scans on the same browser start at once because the model is already there."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "AI Detector",
+    "applicationCategory": "UtilityApplication",
+    "operatingSystem": "Any",
+    "url": "https://site.example/",
+    "description": "Free ai detector that scores English text and each sentence for AI probability in the browser, with no signup and no upload.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Detector"
+    }
+  }
+}

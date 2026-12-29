@@ -1,0 +1,78 @@
+name = "gptzero-ai-detector"
+main = "worker.mjs"
+compatibility_date = "2026-07-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+# An address the site does not have gets the built 404.html with status 404,
+# not an empty body (Mashup Maker's blank 404, 2026-11-24).
+not_found_handling = "404-page"
+
+[observability]
+enabled = true
+
+[version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[vars]
+SHIPSITE_PROJECT_ID = "prj_f1a53e25-729"
+NEXT_PUBLIC_SITE_URL = "https://prj-f1a53e25-729-gptzero-ai-dete.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "production"
+
+[env.preview]
+name = "gptzero-ai-detector-preview"
+workers_dev = true
+
+[env.preview.assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "404-page"
+
+[env.preview.observability]
+enabled = true
+
+[env.preview.version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[env.preview.vars]
+SHIPSITE_PROJECT_ID = "prj_f1a53e25-729"
+NEXT_PUBLIC_SITE_URL = "https://prj-f1a53e25-729-gptzero-ai-dete.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "preview"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "gptzero_ai_detector_preview"
+database_id = "e36d39f5-5032-4423-b9ae-1423d3717d13"
+migrations_dir = "migrations"
+
+[env.production]
+name = "gptzero-ai-detector"
+workers_dev = true
+
+[env.production.assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "404-page"
+
+[env.production.observability]
+enabled = true
+
+[env.production.version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[env.production.vars]
+SHIPSITE_PROJECT_ID = "prj_f1a53e25-729"
+NEXT_PUBLIC_SITE_URL = "https://prj-f1a53e25-729-gptzero-ai-dete.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "production"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "gptzero_ai_detector_production"
+database_id = "b78f0dd6-fd98-4d07-b6cf-c146aaf5f385"
+migrations_dir = "migrations"

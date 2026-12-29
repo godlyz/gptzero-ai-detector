@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29T14:42:24.641Z",
+  "assets": {
+    "/images/highlighted-essay.png": {
+      "path": "/images/highlighted-essay.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A hand holding a teal highlighter marks a passage in an open printed textbook; a yellow highlighted line and eyeglasses are visible on the desk.",
+      "subjectTags": [
+        "highlighter",
+        "textbook",
+        "studying",
+        "hand",
+        "desk"
+      ],
+      "composition": "full-scene",
+      "textDensity": "heavy",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "reference-only",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-29T14:42:24.641Z",
+      "sourceEtag": "2c2ebae42cdf3261911a526b1469c835"
+    },
+    "/images/student-pasting-text.png": {
+      "path": "/images/student-pasting-text.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "A student at a wooden desk writes in an open notebook with a pen while a laptop sits nearby; sticky notes decorate the notebook pages.",
+      "subjectTags": [
+        "student",
+        "notebook",
+        "laptop",
+        "studying",
+        "desk",
+        "writing"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 80,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-29T14:42:24.641Z",
+      "sourceEtag": "63de54b96b7590974d85d37a82889b39"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-29T14:42:24.641Z"
+  }
+}
