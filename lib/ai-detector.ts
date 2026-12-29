@@ -112,11 +112,15 @@ export async function detect(
   const scores: number[][] = [];
   const BATCH = 8;
   for (let index = 0; index < flat.length; index += BATCH) {
-    const results = (await model(flat.slice(index, index + BATCH))) as unknown as Array<Array<{ label: string; score: number }>>;
+    // This model names its classes "AI" and "Human" (no LABEL_0/1): ask for both
+    // and read the AI class by name. Without topk the pipeline answers only the
+    // winning class, which cannot be turned into a probability.
+    const results = (await model(flat.slice(index, index + BATCH), { top_k: 2 })) as unknown as Array<Array<{ label: string; score: number }>>;
     for (const result of results) {
       const vector = Array.isArray(result) ? result : [result];
-      // top_k: false answers one class; top_k: true answers every class with its probability.
-      scores.push(vector.length > 1 ? [vector.find((entry) => /(?:LABEL_)?0$/i.test(entry.label))?.score ?? vector[0].score] : [/(?:LABEL_)?0$/i.test(vector[0].label) ? vector[0].score : 1 - vector[0].score]);
+      const ai = vector.find((entry) => /^(?:LABEL_0|AI)$/i.test(entry.label.trim()));
+      const human = vector.find((entry) => /^(?:LABEL_1|HUMAN)$/i.test(entry.label.trim()));
+      scores.push([ai ? ai.score : human ? 1 - human.score : 0.5]);
     }
     onProgress?.(Math.min(1, (index + BATCH) / flat.length));
   }
