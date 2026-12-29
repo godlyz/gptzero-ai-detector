@@ -1,0 +1,52 @@
+{
+  "title": "AI Detector Privacy Policy",
+  "description": "How AI Detector handles your data: pasted text is scored in your browser and never uploaded, and only account and purchase details are stored when you sign in.",
+  "h1": "AI Detector privacy policy",
+  "heroText": "Text you paste is scored on your own device: every sentence-level score, each mixed marking and the overall AI probability are computed in your browser and never sent to this site. This policy covers the little that is stored.",
+  "ctas": [
+    {
+      "label": "Run the free checker",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-stays",
+      "title": "What stays on your device",
+      "body": "Nothing you paste into the free checker leaves your browser, so there is no copy to request or delete."
+    },
+    {
+      "id": "what-stored",
+      "title": "What is stored when you sign in",
+      "body": "A paid plan needs an account, and that account holds a small record.",
+      "items": [
+        {
+          "title": "Account details",
+          "body": "Your email address and the plan it is on, including its payment status."
+        },
+        {
+          "title": "Saved scans",
+          "body": "The text and results you choose to save to your scan history, kept so you can reopen them."
+        },
+        {
+          "title": "Shareable reports",
+          "body": "The reports you publish, with the text they contain, for as long as they exist."
+        },
+        {
+          "title": "Payment",
+          "body": "Payments are handled by the payment processor; this site keeps the transaction record, not your full card details."
+        }
+      ]
+    },
+    {
+      "id": "use-rights",
+      "title": "How it is used and your choices",
+      "body": "Stored records are used only to run your account and are never sold. You can delete saved scans and reports yourself, or ask for the account and its data to be removed through the [contact form](/contact/). Cookies are explained on the [cookie policy](/cookies/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

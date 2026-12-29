@@ -1,0 +1,52 @@
+{
+  "title": "Contact AI Detector",
+  "description": "Write to AI Detector about a result that looks wrong, a missing feature, a plan or billing question, or a privacy request, and what to include so it can be acted on.",
+  "h1": "Contact AI Detector",
+  "heroText": "Use the form on this page to reach the person who runs AI Detector. Say what happened and what you expected, and a wrong result or a billing question can be looked at directly.",
+  "ctas": [
+    {
+      "label": "Run the free checker",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Most messages fall into one of these, and each is easier to act on with the right details attached.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Include the passage you pasted, the overall AI probability and any sentence marked likely AI or mixed, and what you expected instead."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Describe the step you wanted, such as a report format or a file type for batch scans, and what you would use it for."
+        },
+        {
+          "title": "A plan or billing question",
+          "body": "Add the plan name, the date of the charge and the amount, so the payment can be found."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Give the email address the request concerns and say what should be deleted or exported."
+        }
+      ]
+    },
+    {
+      "id": "what-to-expect",
+      "title": "What to expect",
+      "body": "Messages are read in the order they arrive and answered by email. Privacy questions are covered on the [privacy page](/privacy/), and plan limits on the [pricing page](/pricing/)."
+    },
+    {
+      "id": "not-covered",
+      "title": "What this site cannot help with",
+      "body": "Results from other checkers cannot be reviewed, and purchases made on another site cannot be traced or refunded here."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage"
+  }
+}

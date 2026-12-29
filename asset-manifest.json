@@ -1,0 +1,23 @@
+{
+  "available": [
+    "/images/highlighted-essay.png",
+    "/images/student-pasting-text.png",
+    "/images/vision-manifest.json",
+    "/images/entities/pro.svg",
+    "/images/entities/pro-yearly.svg",
+    "/images/entities/studio.svg",
+    "/images/entities/studio-yearly.svg",
+    "/images/entities/report-pack.svg",
+    "/images/entities/gptzero-free-price.svg",
+    "/images/entities/gptzero-free-chars.svg",
+    "/images/entities/gptzero-free-words.svg",
+    "/images/entities/gptzero-free-files.svg",
+    "/images/entities/gptzero-annual-saving.svg",
+    "/images/entities/cmp-where.svg",
+    "/images/entities/cmp-input.svg",
+    "/images/entities/cmp-result.svg",
+    "/images/entities/cmp-paid.svg",
+    "/images/entities/cmp-best.svg"
+  ],
+  "missing": []
+}

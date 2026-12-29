@@ -1,0 +1,53 @@
+{
+  "title": "AI Detector Terms of Use",
+  "description": "The terms for using AI Detector: what the scores mean, what use is acceptable, how paid plans renew, and who runs the site.",
+  "h1": "AI Detector terms of use",
+  "heroText": "By using AI Detector you agree to these terms. In short: the scores are estimates to inform your own judgement, the free checker is there to use, and paid plans renew until you cancel them.",
+  "ctas": [
+    {
+      "label": "Run the free checker",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-service",
+      "title": "What the service does",
+      "body": "AI Detector scores pasted English text in your browser and returns an AI probability for the whole text and for each sentence. A probability is not a verdict on who wrote something, and decisions about a text remain yours."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "You may use the service only for text you wrote or have the right to check.",
+      "items": [
+        {
+          "title": "Your own responsibility",
+          "body": "You are responsible for how you use a result, including any accusation, grade or decision based on it."
+        },
+        {
+          "title": "No unlawful or abusive use",
+          "body": "Do not use the service to break the law, to attack the service, or to resell its free checker as your own."
+        },
+        {
+          "title": "Third-party checkers",
+          "body": "Comparisons with other detectors, such as the [GPTZero guide](/gptzero/), describe those services for information only."
+        }
+      ]
+    },
+    {
+      "id": "paid-plans",
+      "title": "Paid plans",
+      "body": "Plans and limits are listed on the [pricing page](/pricing/), and subscriptions renew until cancelled under the [refund policy](/refund/). A plan may be suspended if it is used to break these terms, with notice where possible."
+    },
+    {
+      "id": "operator",
+      "title": "Who runs the site",
+      "body": "AI Detector is an independent site run by its owner. It is not affiliated with GPTZero or any other detector or AI company; their names appear only where their offerings are described. Questions go through the [contact form](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "title": "AI Detector Cookie Policy",
+  "description": "Which cookies AI Detector sets: only what a signed-in session and checkout need. No advertising cookies, and the free checker works with cookies blocked.",
+  "h1": "AI Detector cookie policy",
+  "heroText": "A cookie is a small file a site stores in your browser to recognise it later. AI Detector sets as few as possible, and the free checker works with all cookies blocked.",
+  "ctas": [
+    {
+      "label": "Run the free checker",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cookies-set",
+      "title": "Cookies this site sets",
+      "body": "Only cookies that keep you signed in and a purchase on track are used.",
+      "items": [
+        {
+          "title": "Session",
+          "body": "Keeps you signed in to your account after you sign in. Blocking it means signing in again on each page."
+        },
+        {
+          "title": "Checkout",
+          "body": "Remembers which plan you are buying while the payment is completed. Blocking it means a purchase cannot finish."
+        }
+      ]
+    },
+    {
+      "id": "not-set",
+      "title": "Cookies this site does not set",
+      "body": "There is no advertising cookie and no third-party tracker on the free checker."
+    },
+    {
+      "id": "your-choices",
+      "title": "Your choices",
+      "body": "You can block or delete cookies in your browser settings at any time. How account data is stored is covered in the [privacy policy](/privacy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

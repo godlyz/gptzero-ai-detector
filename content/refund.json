@@ -1,0 +1,48 @@
+{
+  "title": "AI Detector Refund and Cancellation Policy",
+  "description": "How cancelling and refunds work at AI Detector: cancel a subscription from your account and keep it to the end of the paid period, and what to do about a wrong charge.",
+  "h1": "AI Detector refund and cancellation policy",
+  "heroText": "You can cancel a subscription at any time and keep using it until the end of the period you paid for. This page explains what that means for each kind of purchase.",
+  "ctas": [
+    {
+      "label": "See the plans",
+      "href": "/pricing/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "subscriptions",
+      "title": "Monthly and yearly subscriptions",
+      "body": "Pro and Studio renew at the end of each period unless you cancel first.",
+      "items": [
+        {
+          "title": "Cancelling",
+          "body": "Cancel from your account before the renewal date and nothing further is charged."
+        },
+        {
+          "title": "After cancelling",
+          "body": "Saved scans and shareable reports stay available until the paid period ends."
+        },
+        {
+          "title": "Unused time",
+          "body": "A cancelled period is not refunded for the days left in it."
+        }
+      ]
+    },
+    {
+      "id": "one-time",
+      "title": "One-time purchases",
+      "body": "The Report Pack is a single purchase that does not renew, so there is nothing to cancel. It is not refunded once its reports have been used."
+    },
+    {
+      "id": "problems",
+      "title": "Problems with a charge",
+      "body": "If a payment was duplicated, made in error or not recognised, write through the [contact form](/contact/) with the date, the amount and the plan, and it will be reviewed. Plan details are on the [pricing page](/pricing/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}
