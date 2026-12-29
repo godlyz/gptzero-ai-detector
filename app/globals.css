@@ -227,5 +227,6 @@ button.aid-detect[aria-disabled="true"]:hover { background: var(--aid-ink); }
 
 /* Footer reads from the same content edge as the header and sections; painted text gets padding. */
 .aid-footer > .ss-container { grid-column: content; }
-.aid-page-head .ss-container, .ss-hero-intro { padding-inline: 0; }
-@media (max-width: 640px) { .ss-hero-intro { padding-inline: 12px; } }
+.aid-page-head .ss-container { padding-inline: 0; }
+.ss-hero > .ss-hero-intro { padding: 16px 20px; }
+@media (max-width: 640px) { .ss-hero > .ss-hero-intro { padding: 12px 14px; } }
