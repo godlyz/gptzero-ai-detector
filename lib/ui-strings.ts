@@ -70,7 +70,11 @@ export const uiStringsEn = {
   contactName: "Your name",
   contactEmail: "Email for the reply",
   contactMessage: "Message",
-  contactSend: "Send message",
+contactFailed: "The message was not sent. Check your connection and try again.",
+contactSend: "Send message",
+contactSent: "Your message is stored. We reply to the email you gave.",
+contactPending: "Sending…",
+  sampleCredit: "Original sample written for AI Detector, released under the CC0 1.0 licence",
   monthly: "Monthly",
   yearly: "Yearly",
 };

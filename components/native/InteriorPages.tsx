@@ -1,3 +1,4 @@
+import ContactForm from "@/components/site/ContactForm";
 import type { ReactNode } from "react";
 import type { NativeRouteProps } from "./registry";
 import { ReadingPage } from "./ReadingPage";
@@ -12,7 +13,12 @@ export function ContactPage({ content, ...rest }: NativeRouteProps) {
       <section className="aid-contact" aria-labelledby="contact-form-title">
         <div className="aid-contact-form">
           <h2 id="contact-form-title">{ui.contactFormTitle}</h2>
-          <form data-shipsite-contact noValidate>
+          <ContactForm
+            label={ui.contactSend}
+            pending={ui.contactPending}
+            sent={ui.contactSent}
+            failed={ui.contactFailed}
+          >
             <div className="aid-field">
               <label htmlFor="contact-name">{ui.contactName}</label>
               <input id="contact-name" name="name" type="text" autoComplete="name" required />
@@ -25,9 +31,7 @@ export function ContactPage({ content, ...rest }: NativeRouteProps) {
               <label htmlFor="contact-message">{ui.contactMessage}</label>
               <textarea id="contact-message" name="message" rows={7} required />
             </div>
-            <button type="submit" className="aid-btn aid-btn-primary">{ui.contactSend}</button>
-            <p data-shipsite-status role="status" aria-live="polite" />
-          </form>
+          </ContactForm>
         </div>
         {topic ? (
           <div className="aid-contact-aside" id={topic.id}>

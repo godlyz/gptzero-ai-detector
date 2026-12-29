@@ -155,9 +155,10 @@ export function AIDetectorTool({ ui, showSamples = true }: { ui: UiStrings; show
           <p className="aid-samples-title">{ui.sampleTitle}</p>
           <div className="aid-sample-list">
             {SAMPLES.map((sample) => (
-              <button key={sample.key} type="button" className="aid-sample" data-demo-sample={sample.key} title={ui.loadSample} onClick={() => applySample(sample)}>
+              <button key={sample.key} type="button" className="aid-sample" data-demo-sample={sample.key} data-shipsite-example title={ui.loadSample} onClick={() => applySample(sample)}>
                 <span>{ui[sample.titleKey]}</span>
                 <span className="aid-sample-meta">{fmt(ui.wordCount, { count: wordCount(sample.text) })}</span>
+                <span className="aid-sample-credit" data-shipsite-example-credit>{ui.sampleCredit}</span>
               </button>
             ))}
           </div>

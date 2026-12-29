@@ -223,6 +223,10 @@ export async function handleSiteApi(request, env, path) {
     if (!message || message.length > 10_000 || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return fail(400, "invalid_input");
     await db.prepare("INSERT INTO shipsite_contact_messages (id, name, email, subject, message, page, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)")
       .bind(id("cm"), (fields.name || "").trim().slice(0, 200) || null, email.slice(0, 200), (fields.subject || "").trim().slice(0, 300) || null, message, (fields.page || "/contact/").slice(0, 200), new Date().toISOString()).run();
+    // A submit that raced hydration arrives as a native form post: send the visitor back to the form.
+    if ((request.headers.get("Accept") || "").includes("text/html")) {
+      return new Response(null, { status: 303, headers: { Location: "/contact/?sent=1" } });
+    }
     return json({ ok: true }, 201);
   }
 
