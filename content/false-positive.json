@@ -1,0 +1,172 @@
+{
+  "title": "AI Detector False Positive: Why It Happens and What to Do",
+  "description": "What an AI detector false positive is, why human-written text gets flagged, and what to show when your own work is wrongly marked as AI-generated.",
+  "h1": "AI Detector False Positives: Why Human Writing Gets Flagged",
+  "heroText": "A false positive is text a person wrote that an AI detector marks as machine-generated. Every detector produces them, this one included: the score is a signal to read, not a verdict on who wrote the text. This page explains why human writing gets flagged, what published research says about error rates, and what to do if your own work is wrongly marked. To test a longer passage of your writing, paste it into the [free AI detector](/) and read the sentence-level marks alongside the overall probability.",
+  "ctas": [
+    {
+      "label": "Check a passage in your browser",
+      "href": "/#tool",
+      "primary": true
+    },
+    {
+      "label": "How the checker works",
+      "href": "/gptzero/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-a-false-positive-is",
+      "title": "What a false positive is",
+      "body": "A detector scores a text by looking for patterns its model associates with machine writing. When those patterns appear in writing a human actually produced, the detector flags it anyway. That is a false positive. No detector, including the one on this site, can eliminate them, because the model never sees the writing process, only the finished words.",
+      "items": [
+        {
+          "title": "False positive",
+          "body": "Human-written text scored as AI-generated. The cost falls on the writer, who has to defend work they did themselves."
+        },
+        {
+          "title": "False negative",
+          "body": "The opposite error: machine-written text that scores as human. Detectors make both kinds of mistake, and fixing one can raise the other."
+        },
+        {
+          "title": "Why it is a signal",
+          "body": "A score says how closely a text matches patterns the model learned, not who typed it. That is why a high score is a reason to read the passage and check its history, not proof of misconduct."
+        }
+      ]
+    },
+    {
+      "id": "why-they-happen",
+      "title": "Why human writing gets flagged",
+      "body": "False positives are not random. Four kinds of human text trigger them most often, and each has a plain reason behind it.",
+      "items": [
+        {
+          "title": "Short texts",
+          "body": "A detector has very little to go on in one or two sentences. A single tidy line such as 'This essay will argue that the policy failed for three reasons.' carries almost no variation for the model to weigh, so a short snippet can score high on almost nothing."
+        },
+        {
+          "title": "Formulaic phrasing",
+          "body": "Lists, conclusions and boilerplate read like machine output because machines learned from text full of them. A heading like 'In conclusion, there are several key factors to consider' is classic human filler that models also produce constantly."
+        },
+        {
+          "title": "Non-native English",
+          "body": "Writers working in English as a second language often choose simpler, safer, more regular sentences, which is exactly what generated text looks like. Academic research has found detectors misjudge this group disproportionately (see the research section below)."
+        },
+        {
+          "title": "Heavily edited drafts",
+          "body": "A human draft polished until every rough edge is gone looks uniform in rhythm and vocabulary, the same evenness detectors associate with machines. A sentence tightened five times can read more 'AI-like' than its first, lumpy version."
+        }
+      ]
+    },
+    {
+      "id": "what-research-says",
+      "title": "What research and vendors report",
+      "body": "Independent studies and vendor claims tell different stories, and each has limits worth knowing before you trust any number.",
+      "items": [
+        {
+          "title": "Weber-Wulff et al., 2023",
+          "body": "A peer-reviewed study in the International Journal for Educational Integrity tested more than a dozen publicly available detectors and found accuracy well below what their marketing suggested, with results worsening on shorter and edited texts. Limit: it covered tools as they existed in 2023, and detectors change quickly."
+        },
+        {
+          "title": "Liang et al., Stanford CRFM, 2023",
+          "body": "The Stanford study 'GPT Detectors Are Biased Against Non-Native English Writers' found that commercially available detectors frequently flagged essays by non-native speakers as AI-generated. Limit: its samples were TOEFL essays and comparable short pieces, not long documents, so it speaks to short student writing most directly."
+        },
+        {
+          "title": "Turnitin, 2024",
+          "body": "Turnitin launched its AI writing detector claiming a low false positive rate (under 1% by its own testing) while acknowledging that some human writing would still be flagged. Limit: this is a vendor's own figure from its own test set, not an independent audit, and it applies to Turnitin's model only."
+        }
+      ]
+    },
+    {
+      "id": "how-this-detector-can-misread",
+      "title": "How this checker can misread prose",
+      "body": "This site runs an open-source model, released under the Apache-2.0 license, entirely in your browser. It is trained on English only and works by reading two properties at the sentence level: perplexity, roughly how predictable each sentence is, and burstiness, how much that predictability varies from sentence to sentence. Careful, even, predictable human prose, a polished conclusion, a formal summary, a paragraph by a writer choosing plain words, scores as machine-like precisely because it is well behaved. That is a known limit of the approach, not a failure of your writing.",
+      "items": [
+        {
+          "title": "English only",
+          "body": "The model was trained on English text. Scores on other languages are meaningless, so paste English only."
+        },
+        {
+          "title": "Sentence-level reading",
+          "body": "Each sentence is scored separately and coloured likely AI, mixed or likely human, then combined into the overall probability you see at the top."
+        },
+        {
+          "title": "The bias toward unevenness",
+          "body": "Because the model expects human writing to vary, uniform prose is marked up. Knowing this, read a high score on careful writing as a prompt to check the passage, not an accusation."
+        }
+      ]
+    },
+    {
+      "id": "lower-the-risk",
+      "title": "How to lower the risk of being flagged",
+      "body": "You cannot make yourself unflaggable, and you should not rewrite your voice to fool a detector. But a few habits make a wrong flag far easier to resolve.",
+      "items": [
+        {
+          "title": "Keep drafts and version history",
+          "body": "Write in a tool that saves versions, and keep your early drafts. A folder of rough to final versions is the strongest evidence that a human worked through the piece."
+        },
+        {
+          "title": "Check longer passages",
+          "body": "Run a full section or essay, not single sentences. Short inputs give the model almost nothing to weigh and produce erratic scores; this checker accepts up to 5,000 words per run."
+        },
+        {
+          "title": "Read the sentence marks, not just the total",
+          "body": "A worked example: paste an essay, press Detect AI, and suppose the overall score reads 60% AI. Open the marked text and you may find that only the introduction and the concluding summary are coloured likely AI while every body paragraph reads as likely human. That pattern, formulaic bookends around varied argument, is a classic false-positive shape; a text that is machine-written throughout shows the opposite, uniform colour top to bottom."
+        },
+        {
+          "title": "Compare against a known text",
+          "body": "Run an older piece you know is entirely yours. Its score gives a personal baseline: if both pieces score similarly, the score reflects your voice, not your method."
+        }
+      ]
+    },
+    {
+      "id": "wrongly-flagged",
+      "title": "What to do if your work is wrongly flagged",
+      "body": "If a teacher or editor reports a detector score against writing you did yourself, the goal is to move the conversation from the score to the writing and its history.",
+      "items": [
+        {
+          "title": "Gather your evidence",
+          "body": "Collect your drafts, the version history from your editor, and any notes or outlines you made before writing. Screenshots of the document's edit timeline help because they show the work unfolding over time."
+        },
+        {
+          "title": "Ask for a human review",
+          "body": "Politely request that the reviewer read the writing itself, your sources, your earlier work in the course or publication, and your notes. A conversation about the argument is a better test of authorship than any score."
+        },
+        {
+          "title": "Point to the limits",
+          "body": "The research above is worth citing: independent studies have documented detectors misjudging careful and non-native writing, and vendors themselves concede false positives occur. Most schools treat a detector score as a prompt for review, not as proof."
+        }
+      ]
+    },
+    {
+      "id": "recheck-now",
+      "title": "Re-check a longer passage",
+      "body": "If a short excerpt of yours scored high, run the full piece before drawing any conclusion. The [checker on the home page](/) is free, needs no account, and never uploads your text: paste the whole essay or article and read the sentence-level marks next to the overall probability."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can a detector be wrong about my essay?",
+      "answer": "Yes. Every AI detector produces false positives, and independent research has documented them at meaningful rates. A high score means the text resembles patterns the model associates with machine writing; it does not establish who wrote it. Keep your drafts and ask for a human review of the writing itself."
+    },
+    {
+      "question": "Do short texts get flagged more?",
+      "answer": "Short texts give a detector very little evidence, so their scores are less reliable and swing more easily. A single tidy sentence can score high on almost nothing. Always check a full paragraph or longer passage, and compare it against a longer piece you know is yours."
+    },
+    {
+      "question": "Is a high AI score proof that I used AI?",
+      "answer": "No. A score is a probability estimate from a statistical model, not evidence of how a text was produced. Careful, formulaic or heavily edited human writing scores high all the time. Drafts, version history and a conversation about the work are better evidence of authorship than any detector output."
+    },
+    {
+      "question": "Why did only some of my sentences get marked?",
+      "answer": "The checker scores each sentence separately by its predictability and variation. Uniform, formulaic sentences, such as introductions and conclusions, are marked more often than varied argument. Seeing scattered marks around otherwise human-coloured paragraphs is a common false-positive pattern, not a sign the whole text is suspect."
+    },
+    {
+      "question": "Why was my writing flagged when English is not my first language?",
+      "answer": "Non-native writers often choose simpler, more regular sentence structures, which resemble generated text. A 2023 Stanford study found commercial detectors disproportionately flag essays by non-native English writers. If this happens to you, cite that research and ask for a human review."
+    },
+    {
+      "question": "Should I rewrite my text to lower the score?",
+      "answer": "No. Rewriting purely to fool a detector distorts your voice, does not address the underlying mistake, and this site does not help with it. Instead, check longer passages, keep your drafts as evidence, and treat the score as one signal among several."
+    }
+  ]
+}

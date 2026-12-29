@@ -235,6 +235,17 @@
       "copyContractRef": "copy:c6b3e689b8a0008557f456f3670d7c0f9d8f2091c382d3f655ac38f309052a2c",
       "verdict": "not_applicable",
       "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/false-positive/",
+      "contentKey": "false-positive",
+      "role": "guide",
+      "title": "AI Detector False Positive: Why It Happens and What to Do",
+      "description": "What an AI detector false positive is, why human-written text gets flagged, and what to show when your own work is wrongly marked as AI-generated.",
+      "index": true,
+      "navLabel": "False positives",
+      "lastModified": "2026-12-29",
+      "canonical": "/false-positive/"
     }
   ],
   "nav": [
@@ -249,6 +260,10 @@
     {
       "label": "GPTZero Guide",
       "href": "/gptzero/"
+    },
+    {
+      "label": "False positives",
+      "href": "/false-positive/"
     },
     {
       "label": "Contact",
@@ -1003,14 +1018,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in",
-      "payment_platform"
-    ]
-  },
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -1370,6 +1377,10 @@
         {
           "label": "GPTZero Guide",
           "href": "/gptzero/"
+        },
+        {
+          "label": "False positives",
+          "href": "/false-positive/"
         }
       ]
     },
@@ -1404,5 +1415,16 @@
       ]
     }
   ],
-  "footerNote": "This is an independent site run by its owner and is not affiliated with GPTZero or OpenAI. Detector scores are a signal, never proof, and should not be used on their own to judge a writer."
+  "footerNote": "This is an independent site run by its owner and is not affiliated with GPTZero or OpenAI. Detector scores are a signal, never proof, and should not be used on their own to judge a writer.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  },
+  "analyticsTags": {
+    "ga4": "G-D0JKVJQE1S"
+  }
 }

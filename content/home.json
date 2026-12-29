@@ -60,7 +60,7 @@
       "items": [
         {
           "title": "Human text can score high",
-          "body": "Formulaic, careful or simple prose looks machine-like to every detector. A high score on writing you know is yours is a false positive, not a finding."
+          "body": "Formulaic, careful or simple prose looks machine-like to every detector. A high score on writing you know is yours is a false positive, not a finding; the [false positive guide](/false-positive/) says what to do about it."
         },
         {
           "title": "Edited AI text can score low",
@@ -137,6 +137,10 @@
     {
       "question": "Why does the first scan take a while?",
       "answer": "The first press downloads the model, about 500 MB, and prepares it in your browser. A line under the button names each stage and a bar fills as it goes. Later scans on the same browser start at once because the model is already there."
+    },
+    {
+      "question": "Why was my own writing flagged as AI?",
+      "answer": "Every detector marks some formal, careful or simple human prose as machine-like. A high score on writing you know is yours is a false positive, not a verdict; the [false positive guide](/false-positive/) explains why it happens and what to do next."
     }
   ],
   "schema": {
