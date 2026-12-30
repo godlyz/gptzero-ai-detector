@@ -8,6 +8,8 @@ import { HomePage } from "./HomePage";
 import { ContactPage } from "./InteriorPages";
 import { CookiesPage } from "./InteriorPages";
 import { GptzeroPage } from "./InteriorPages";
+import { GptzeroVsZerogptPage } from "./InteriorPages";
+import { HowItWorksPage } from "./InteriorPages";
 import { PricingPage } from "./PricingPage";
 import { PrivacyPage } from "./InteriorPages";
 import { RefundPage } from "./InteriorPages";
@@ -28,6 +30,8 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
   "/gptzero/": GptzeroPage,
+  "/gptzero-vs-zerogpt/": GptzeroVsZerogptPage,
+  "/how-it-works/": HowItWorksPage,
   "/pricing/": PricingPage,
   "/privacy/": PrivacyPage,
   "/refund/": RefundPage,

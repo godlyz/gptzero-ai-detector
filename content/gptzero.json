@@ -118,7 +118,7 @@
     {
       "id": "how-to-use",
       "title": "Checking a text here",
-      "body": "Paste the text into the box on the home page and press Detect AI. The checker runs in the browser, so the text is not uploaded: the first run downloads the model, about 500 MB, and after that a 2,000-word essay scores in a few seconds. Two sample texts sit above the box for trying it without pasting anything, and Clear and Undo put your own text back after a sample.",
+      "body": "Paste the text into the box on the home page and press Detect AI. The checker runs in the browser, so the text is not uploaded: the first run downloads the model, about 500 MB, and after that a 2,000-word essay scores in a few seconds. Two sample texts sit above the box for trying it without pasting anything, and Clear and Undo put your own text back after a sample. Each stage is explained in the [how it works guide](/how-it-works/).",
       "steps": [
         {
           "title": "Paste the text",
@@ -238,7 +238,7 @@
     },
     {
       "question": "Why do two AI detectors give different scores for the same text?",
-      "answer": "Each detector scores with its own model and its own idea of what human writing looks like, so one may call a passage 90% AI and another 40%. A detector's number is a probability from one model, not a measurement of who typed the words."
+      "answer": "Each detector scores with its own model and its own idea of what human writing looks like, so one may call a passage 90% AI and another 40%. A detector's number is a probability from one model, not a measurement of who typed the words. A side-by-side of two detectors is in [GPTZero vs ZeroGPT](/gptzero-vs-zerogpt/)."
     },
     {
       "question": "Does a low AI score prove a person wrote the text?",
