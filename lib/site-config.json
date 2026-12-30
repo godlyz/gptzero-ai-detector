@@ -1405,7 +1405,12 @@
       "payment_platform"
     ]
   },
+  "attribution": false,
   "analyticsTags": {
-    "ga4": "G-D0JKVJQE1S"
+    "ga4": "G-D0JKVJQE1S",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "ai-detector.dev"
+    }
   }
 }
