@@ -132,7 +132,7 @@ export function AIDetectorTool({ ui, showSamples = true }: { ui: UiStrings; show
               <button type="button" className="aid-secondary" onClick={stop}>{ui.stop}</button>
             </div>
           ) : (
-            <button type="button" className="ss-primary aid-detect" onClick={run} aria-disabled={empty || overLimit ? "true" : undefined} data-jtbd-action data-demo-run>
+            <button type="button" className="ss-primary aid-detect" onClick={run} data-jtbd-action data-demo-run>
               {empty && !overLimit ? ui.pasteFirst : overLimit ? fmt(ui.errorTooLong, { max: 20000 }) : ui.detect}
             </button>
           )}
