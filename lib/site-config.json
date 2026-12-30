@@ -102,6 +102,58 @@
       "lastModified": "2026-12-29"
     },
     {
+      "path": "/how-it-works/",
+      "contentKey": "how-it-works",
+      "title": "How the AI Detector Works: From Paste to Sentence Marks",
+      "description": "How this free AI detector works: the open-source model that loads into your browser, how each sentence is scored, how the overall AI probability is built, and what the marks mean.",
+      "index": true,
+      "canonical": "/how-it-works/",
+      "navLabel": "How It Works",
+      "role": "compare",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/how-it-works/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/gptzero-vs-zerogpt/",
+      "contentKey": "gptzero-vs-zerogpt",
+      "title": "GPTZero vs ZeroGPT: How the Two AI Detectors Compare",
+      "description": "How GPTZero and ZeroGPT differ as AI detectors: what each scores, where each is built, why their scores disagree, and when a browser-based checker such as this site's is the simpler choice.",
+      "index": true,
+      "canonical": "/gptzero-vs-zerogpt/",
+      "navLabel": "GPTZero vs ZeroGPT",
+      "role": "compare",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/gptzero-vs-zerogpt/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
       "path": "/contact/",
       "contentKey": "contact",
       "title": "Contact AI Detector",
