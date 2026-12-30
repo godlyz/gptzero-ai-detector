@@ -14,7 +14,7 @@
     {
       "id": "how-it-works-brief",
       "title": "How the check works",
-      "body": "An open-source model trained on human writing and on chatbot answers loads into your browser the first time you press Detect AI (about 500 MB; every later run starts at once), reads every sentence on its own, then the whole piece.",
+      "body": "An open-source model trained on human writing and on chatbot answers loads into your browser the first time you press Detect AI (about 500 MB; every later run starts at once), reads every sentence on its own, then the whole piece. A step-by-step walkthrough is in the [how it works guide](/how-it-works/).",
       "items": [
         {
           "title": "Each sentence is scored",
@@ -107,7 +107,7 @@
     },
     {
       "question": "How is this different from GPTZero?",
-      "answer": "GPTZero is a separate company, not related to this site. Its free allowance, paid plans and where this checker differs are covered in the [GPTZero guide](/gptzero/)."
+      "answer": "GPTZero is a separate company, not related to this site. Its free allowance, paid plans and where this checker differs are covered in the [GPTZero guide](/gptzero/), and GPTZero and ZeroGPT are compared side by side in the [GPTZero vs ZeroGPT guide](/gptzero-vs-zerogpt/)."
     },
     {
       "question": "Can a teacher rely on it to accuse a student?",

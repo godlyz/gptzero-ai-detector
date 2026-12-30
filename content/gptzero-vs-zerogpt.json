@@ -1,0 +1,169 @@
+{
+  "title": "GPTZero vs ZeroGPT: How the Two AI Detectors Compare",
+  "description": "How GPTZero and ZeroGPT differ as AI detectors: what each scores, where each is built, why their scores disagree, and when a browser-based checker such as this site's is the simpler choice.",
+  "h1": "GPTZero vs ZeroGPT",
+  "heroText": "GPTZero and ZeroGPT are two separate AI detectors from two different companies, and people comparing them usually want to know which result to trust. This page compares what each tool does, why their scores disagree on the same text, and what neither can prove, alongside the [GPTZero guide](/gptzero/) and the [free browser-based AI detector](/) on this site.",
+  "ctas": [
+    {
+      "label": "Check text in your browser",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Read the GPTZero guide",
+      "href": "/gptzero/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "two-tools",
+      "title": "Two detectors, two companies",
+      "body": "The similar names invite confusion, but the tools are unrelated. GPTZero is built for teachers and editors marking class sets of writing; ZeroGPT is a web-based detector aimed at quick pasted checks. Neither is made by OpenAI or any model maker, and neither is connected to the other or to this site.",
+      "items": [
+        {
+          "title": "GPTZero",
+          "body": "Made by GPTZero Technology Inc. Scores pasted text and uploaded files on its own servers, with sentence highlights and paid plans around class use."
+        },
+        {
+          "title": "ZeroGPT",
+          "body": "A separate web service. Scores pasted text and gives a percentage with sentence highlighting, aimed at quick single checks."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "How they compare",
+      "body": "Both answer the same question — how likely is this text AI-generated — with different models, different training data and different thresholds, which is why the same text rarely gets the same number twice.",
+      "table": {
+        "caption": "GPTZero compared with ZeroGPT",
+        "columns": [
+          "",
+          "GPTZero",
+          "ZeroGPT"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Maker",
+              "GPTZero Technology Inc.",
+              "A separate company, unaffiliated"
+            ]
+          },
+          {
+            "cells": [
+              "Where text is processed",
+              "On GPTZero's servers",
+              "On ZeroGPT's servers"
+            ]
+          },
+          {
+            "cells": [
+              "Built around",
+              "Teachers and editors, class sets of files",
+              "Quick pasted checks on the web"
+            ]
+          },
+          {
+            "cells": [
+              "Result",
+              "Sentence highlights and an overall score",
+              "A percentage with sentence highlighting"
+            ]
+          },
+          {
+            "cells": [
+              "Uploads your text",
+              "Yes",
+              "Yes"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "scores-differ",
+      "title": "Why their scores differ",
+      "body": "Each detector scores with its own model and its own idea of what human writing looks like, so one may call a passage 90% AI and another 40%. Neither number is a measurement of who typed the words; each is one model's estimate. A large gap between the two tools is a sign to read the text yourself, not a sign that one of them is broken.",
+      "items": []
+    },
+    {
+      "id": "shared-limits",
+      "title": "What neither can do",
+      "body": "No detector, GPTZero or ZeroGPT included, can prove who wrote a text. Both miss lightly edited output from newer models and both flag formal, list-like human writing as more AI-like. A peer-reviewed study in the journal Patterns found that commercial detectors wrongly flagged most essays by non-native English writers as AI ([Patterns, 2023](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10382961)), so a score alone is not evidence of misconduct.",
+      "items": [
+        {
+          "title": "Edited AI text can pass",
+          "body": "A draft heavily reworked by a person often reads as human to both tools."
+        },
+        {
+          "title": "Human text can fail",
+          "body": "Formulaic, careful prose looks machine-like to both."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "A third option that never uploads",
+      "body": "Both tools score on their servers, so the text leaves your device. The checker on the [home page](/) runs an open-source model in your browser instead: paste text, get an overall AI probability with every sentence marked, and nothing is uploaded. GPTZero's own free limits are set out in the [GPTZero guide](/gptzero/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Are GPTZero and ZeroGPT the same company?",
+      "answer": "No. They are two separate AI detectors from two unrelated companies, and neither is made by OpenAI. The shared GPT in the names refers to the model family both were first trained to spot."
+    },
+    {
+      "question": "Which detector is more accurate?",
+      "answer": "Neither publishes a figure this site can verify, and accuracy depends on the text. Detectors are often wrong, and wrong more often on some writers, such as non-native English writers. Use any score to decide what to reread, not to settle authorship."
+    },
+    {
+      "question": "Can either tool say which AI model wrote a text?",
+      "answer": "No. Both estimate how likely a text is AI-generated. A detector that names the exact model behind a text is guessing."
+    },
+    {
+      "question": "Is this site GPTZero or ZeroGPT?",
+      "answer": "No. This is an independent checker with its own model that runs in your browser and uploads nothing. It is compared with GPTZero in the [GPTZero guide](/gptzero/), and you can try it on the [home page](/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://site.example/gptzero-vs-zerogpt/#article",
+        "headline": "GPTZero vs ZeroGPT",
+        "description": "How GPTZero and ZeroGPT differ as AI detectors: what each scores, where each is built, why their scores disagree, and when a browser-based checker is the simpler choice.",
+        "author": {
+          "@type": "Organization",
+          "name": "AI Detector",
+          "url": "https://site.example/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "AI Detector",
+          "url": "https://site.example/"
+        },
+        "mainEntityOfPage": "https://site.example/gptzero-vs-zerogpt/",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "AI Detector",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "GPTZero vs ZeroGPT",
+            "item": "https://site.example/gptzero-vs-zerogpt/"
+          }
+        ]
+      }
+    ]
+  }
+}

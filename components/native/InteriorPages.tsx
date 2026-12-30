@@ -44,6 +44,8 @@ export function ContactPage({ content, ...rest }: NativeRouteProps) {
     </ReadingPage>
   );
 }
+export function HowItWorksPage(props: NativeRouteProps) { return <ReadingPage {...props} />; }
+export function GptzeroVsZerogptPage(props: NativeRouteProps) { return <ReadingPage {...props} />; }
 export function PrivacyPage(props: NativeRouteProps) { return <ReadingPage {...props} />; }
 export function TermsPage(props: NativeRouteProps) { return <ReadingPage {...props} />; }
 export function CookiesPage(props: NativeRouteProps) { return <ReadingPage {...props} />; }

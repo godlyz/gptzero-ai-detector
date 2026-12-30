@@ -1,0 +1,148 @@
+{
+  "title": "How the AI Detector Works: From Paste to Sentence Marks",
+  "description": "How this free AI detector works: the open-source model that loads into your browser, how each sentence is scored, how the overall AI probability is built, and what the marks mean.",
+  "h1": "How the AI detector works",
+  "heroText": "Every check follows the same path: you paste English text, an open-source model loads into your browser and reads each sentence on its own, and the scores combine into one overall AI probability with every sentence marked. Nothing is uploaded — the [free AI detector](/) runs entirely on your device.",
+  "ctas": [
+    {
+      "label": "Run a check now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Read the GPTZero guide",
+      "href": "/gptzero/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "model",
+      "title": "The model in your browser",
+      "body": "An open-source model trained on human writing and on chatbot answers is downloaded the first time you press Detect AI — about 500 MB, once. Every later run starts at once because the model is already on your device. It scores where you are, so there is no sign-up and no upload of your text.",
+      "items": [
+        {
+          "title": "One download, then instant",
+          "body": "The model is fetched from Hugging Face on the first scan; afterwards the same browser starts each scan immediately."
+        },
+        {
+          "title": "No server sees your text",
+          "body": "Scoring happens on your own device. What is and is not stored is covered in the [privacy policy](/privacy/)."
+        },
+        {
+          "title": "English only",
+          "body": "The model reads English. Text in other languages is not scored reliably."
+        }
+      ]
+    },
+    {
+      "id": "sentences",
+      "title": "Each sentence is scored",
+      "body": "The model reads every sentence on its own and gives it a likelihood of being AI-generated. Each sentence is underlined in one of three colours: likely AI, mixed, or likely human. Hover or tap a marked sentence to read its label, so you can see exactly which lines moved the result.",
+      "items": [
+        {
+          "title": "Likely AI",
+          "body": "Formal, even, list-like prose that matches the patterns the model associates with chatbot output."
+        },
+        {
+          "title": "Mixed",
+          "body": "Sentences that could be either: a human pattern with machine-like phrasing, or the reverse."
+        },
+        {
+          "title": "Likely human",
+          "body": "Writing with the irregularity and variation the model associates with people."
+        }
+      ]
+    },
+    {
+      "id": "overall",
+      "title": "One overall probability",
+      "body": "The sentence scores combine into a single AI probability for the full text, from 0 to 100. Read the sentence marks first: a few marked sentences in mostly human text give a middling total, so the marks tell you where the number actually comes from.",
+      "items": []
+    },
+    {
+      "id": "burstiness",
+      "title": "Why variation matters",
+      "body": "Detectors read burstiness, the mix of short and long, simple and complex sentences. Human writing tends to vary more from one sentence to the next than chatbot output does. That is why a draft a person rewrote by hand often shifts toward likely human: the marks follow the edit, not the original source.",
+      "items": []
+    },
+    {
+      "id": "limits",
+      "title": "Reading the result honestly",
+      "body": "The percentage is one signal, never proof. A peer-reviewed study in the journal Patterns found that seven commercial detectors wrongly flagged most essays by non-native English writers as AI ([Patterns, 2023](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10382961)). A high score on writing you know is yours is a false positive, and a low score does not prove no AI was involved. How another detector handles the same question is covered in the [GPTZero guide](/gptzero/), which also compares its free plan with this checker.",
+      "items": [
+        {
+          "title": "Short passages are less reliable",
+          "body": "A sentence or two gives the model little to read. Results are steadier on a paragraph or more."
+        },
+        {
+          "title": "Use it to decide what to reread",
+          "body": "Read the marked sentences and decide whether they sound like the writer, not whether the number settles the question."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Try it on your text",
+      "body": "Paste English text on the [home page](/#tool), press Detect AI, and read the sentence marks before the total."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the check run on a server?",
+      "answer": "No. The model runs in your browser, so the text is never sent anywhere. The only download is the model itself, once, on the first scan."
+    },
+    {
+      "question": "Why does the first scan take a while?",
+      "answer": "The first press downloads the model, about 500 MB, and prepares it in your browser. A line under the button names each stage and a bar fills as it goes. Later scans start at once because the model is already there."
+    },
+    {
+      "question": "Can the marks identify which AI tool wrote a sentence?",
+      "answer": "No. A mark says how likely the sentence is AI-generated, not which model produced it, and no detector can reliably name the model."
+    },
+    {
+      "question": "Where do I compare this checker with GPTZero?",
+      "answer": "The [GPTZero guide](/gptzero/) covers its free limits, how to run a scan there, and how it differs from this browser-based checker."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://site.example/how-it-works/#article",
+        "headline": "How the AI detector works",
+        "description": "How this free AI detector works: the open-source model that loads into your browser, how each sentence is scored, how the overall AI probability is built, and what the marks mean.",
+        "author": {
+          "@type": "Organization",
+          "name": "AI Detector",
+          "url": "https://site.example/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "AI Detector",
+          "url": "https://site.example/"
+        },
+        "mainEntityOfPage": "https://site.example/how-it-works/",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "AI Detector",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "How it works",
+            "item": "https://site.example/how-it-works/"
+          }
+        ]
+      }
+    ]
+  }
+}
