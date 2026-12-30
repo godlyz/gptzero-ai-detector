@@ -73,12 +73,6 @@
       ]
     },
     {
-      "id": "for-frequent-checks",
-      "title": "Checking many texts",
-      "body": "The checker is free for as many single checks as you like: up to 20,000 characters of pasted English each time, no sign-up, and Download report saves the marked result as a file. Teachers, editors and writers who work through many drafts can add saved scans, batch files and shareable reports on a paid plan (coming soon; see the [pricing page](/pricing/)).",
-      "items": []
-    },
-    {
       "id": "closing",
       "title": "Check your text now",
       "body": "Paste your English text in the box, press Detect AI, and read the sentence marks before the total."

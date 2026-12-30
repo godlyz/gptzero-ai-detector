@@ -44,7 +44,7 @@ export function AIDetectorTool({ ui, showSamples = true }: { ui: UiStrings; show
   const run = useCallback(async (value?: string) => {
     const source = value ?? text;
     const sourceWords = wordCount(source);
-    if (sourceWords === 0) { setFailure({ kind: "empty" }); setState("error"); return; }
+    if (sourceWords === 0) { setFailure({ kind: "empty" }); setState("error"); setResult(null); return; }
     if (sourceWords > 20000) { setFailure({ kind: "too_long" }); setState("error"); return; }
     const id = ++runId.current;
     cancelled.current = false;
@@ -118,7 +118,7 @@ export function AIDetectorTool({ ui, showSamples = true }: { ui: UiStrings; show
             <span className="aid-count">{fmt(ui.wordCount, { count: words })}</span>
           </div>
           <textarea id="tool-text" data-tool-input="source" name="text" value={text} placeholder={ui.textPlaceholder}
-            spellCheck={false} lang="en" rows={6} onChange={(event) => { setText(event.target.value); setPrevious(null); setResult(null); setFailure(null); }} />
+            spellCheck={false} lang="en" rows={5} onChange={(event) => { setText(event.target.value); setPrevious(null); setResult(null); setFailure(null); }} />
           <div className="aid-input-foot">
             <button type="button" className="aid-quiet" onClick={clear} aria-disabled={empty || state === "working"}>{ui.clear}</button>
             {previous !== null ? <button type="button" className="aid-quiet" onClick={undo}>{ui.undo}</button> : null}
@@ -136,7 +136,7 @@ export function AIDetectorTool({ ui, showSamples = true }: { ui: UiStrings; show
             </div>
           ) : (
             <button type="button" className="ss-primary aid-detect" onClick={() => run()} data-jtbd-action data-demo-run>
-              {empty && !overLimit ? ui.pasteFirst : overLimit ? fmt(ui.errorTooLong, { max: 20000 }) : ui.detect}
+              {ui.detect}
             </button>
           )}
           {overLimit && state !== "working" ? <p className="aid-hint" role="alert">{fmt(ui.errorTooLong, { max: 20000 })}</p> : null}
@@ -160,7 +160,7 @@ export function AIDetectorTool({ ui, showSamples = true }: { ui: UiStrings; show
             {SAMPLES.map((sample) => (
               <button key={sample.key} type="button" className="aid-sample" data-demo-sample={sample.key} data-shipsite-example title={ui.loadSample} onClick={() => applySample(sample)}>
                 <span>{ui[sample.titleKey]}</span>
-                <span className="aid-sample-meta">{fmt(ui.wordCount, { count: wordCount(sample.text) })}</span>
+                <span className="aid-sample-meta" data-demo-result>{fmt(ui.sampleExample, { score: sample.expect.score, counts: fmt(ui.countsLine, { ai: sample.expect.ai, mixed: sample.expect.mixed, human: sample.expect.human }) })}</span>
               </button>
             ))}
             <span className="aid-sample-credit" data-shipsite-example-credit>{ui.sampleCredit}</span>

@@ -65,6 +65,7 @@ export const uiStringsEn = {
   sampleHumanTitle: "Passage likely written by a person",
   sampleMixedTitle: "Passage with mixed signal",
   sampleResultFor: "Result for this sample",
+  sampleExample: "About {score}% AI: {counts}",
   checkoutClosed: "Checkout is closed right now, so no plan can be bought today. The checker above the fold is free and needs no account.",
   contactFormTitle: "Send a message",
   contactName: "Your name",
