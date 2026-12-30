@@ -8,7 +8,7 @@ import { uiStringsFor } from "@/lib/ui-strings";
 
 
 /** A reading page: its title line, its sections in copy order, its questions, back to the checker. */
-export function ReadingPage({ content, config, children, lead }: NativeRouteProps & { children?: ReactNode; lead?: ReactNode }) {
+export function ReadingPage({ content, config, children, lead, actions }: NativeRouteProps & { children?: ReactNode; lead?: ReactNode; actions?: ReactNode }) {
   const flow = content.sections.filter((s) => s.id !== "closing");
   const closing = content.sections.find((s) => s.id === "closing");
   return (
@@ -17,6 +17,7 @@ export function ReadingPage({ content, config, children, lead }: NativeRouteProp
         <div className="ss-container">
         <h1>{content.h1}</h1>
         {lead ?? (content.heroText ? <p className="aid-page-lede">{inline(content.heroText)}</p> : null)}
+        {actions}
       </div>
       </header>
       {children}

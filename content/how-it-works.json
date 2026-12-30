@@ -1,0 +1,153 @@
+{
+  "title": "How Do AI Detectors Work? Signals, Not Verdicts",
+  "description": "How AI detectors measure perplexity, burstiness and sentence-level signals, why a result is a probability, and a worked example you can rerun in your browser.",
+  "h1": "How Do AI Detectors Work?",
+  "heroText": "An AI detector does not read minds. It measures how predictable each word is to a language model, how much the sentences vary in shape, and which individual sentences carry machine-like patterns. This page walks through each of those signals in plain terms, works through a real example you can rerun in seconds, and then hands you the [free AI detector](/) on the home page, where you can check your own English text with no sign-up.",
+  "ctas": [
+    {
+      "label": "Check text in your browser",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Read the GPTZero guide",
+      "href": "/gptzero/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-detectors-measure",
+      "title": "What an AI detector measures",
+      "body": "When you ask how do AI detectors work, the honest answer is that they look for statistical fingerprints of generated text, not for meaning. Three signals matter most, and this site's checker combines them into one score.",
+      "items": [
+        {
+          "title": "Perplexity: how predictable each word is",
+          "body": "Language models generate text by picking the most likely next word again and again, so their output tends to use words a model finds easy to predict. A detector runs the same kind of maths over your text and measures that predictability. Writing in which the next word is constantly obvious scores as more machine-like; writing full of surprises scores as more human."
+        },
+        {
+          "title": "Burstiness: how much the sentences vary",
+          "body": "Human writers mix long, winding sentences with short ones, and shift structure mid-paragraph. Generated text is more even, sentence to sentence, than most people write. Detectors measure this variation — called burstiness — and treat flat, uniform rhythm as one more hint toward machine authorship."
+        },
+        {
+          "title": "Sentence-level scoring",
+          "body": "An overall number hides too much, so detectors also score the text sentence by sentence. That is what turns a bare percentage into something you can act on: you can see which passages carry the machine-like signals and judge them for yourself."
+        },
+        {
+          "title": "The model behind this site",
+          "body": "The checker on this site is an open-source RoBERTa model trained to tell human writing from chatbot writing. It computes the signals above and produces the overall probability and sentence marks described further down this page."
+        }
+      ]
+    },
+    {
+      "id": "probability-not-verdict",
+      "title": "Why the result is a probability, not a verdict",
+      "body": "Every result on this site is a signal, not a verdict. The score is a 0–100 AI probability: how strongly the model's patterns resemble generated writing. It is evidence to read, not proof of anything. Two reasons keep it that way. First, the patterns the model measures are patterns human writing can also have, so a high score always leaves room for a human author. Second, no detector — this one, or commercial tools like GPTZero — can identify a writer, only quantify stylistic resemblance. That is why the result page states its limits next to the number instead of calling the text AI-written. If you are weighing a score against someone, our [GPTZero guide](/gptzero/) goes through how the better-known tool frames the same problem, and why the major detectors all stop short of calling a text proof.",
+      "items": [
+        {
+          "title": "What a high score means",
+          "body": "The text contains patterns the model associates with generated writing. That is a reason to read the passage again, starting with the marked sentences."
+        },
+        {
+          "title": "What a low score means",
+          "body": "The text reads as more human than machine-like to this model. It is not a certificate of human authorship, only a weaker signal."
+        },
+        {
+          "title": "What it never means",
+          "body": "A probability is not evidence of misconduct on its own, and no number on this site should be presented to anyone as proof of who wrote a text."
+        }
+      ]
+    },
+    {
+      "id": "false-positives",
+      "title": "Where false positives come from",
+      "body": "A false positive is a human-written text that scores as machine-like. They happen for mechanical reasons, not random ones, and knowing the mechanisms lets you predict them before you paste.",
+      "items": [
+        {
+          "title": "Formulaic human prose",
+          "body": "Writing that follows a template — standard essay structure, boilerplate business copy, documentation — tends to choose predictable words in a steady rhythm. That is exactly what perplexity and burstiness reward machines for, so templated human writing can score high."
+        },
+        {
+          "title": "Careful, simple human prose",
+          "body": "Non-native speakers, and careful writers who deliberately keep sentences plain and even, produce text with low burstiness. The model reads that consistency as a machine-like trait even though the author is human."
+        },
+        {
+          "title": "Heavily edited AI text",
+          "body": "The opposite error also exists: take generated output and rewrite it in your own voice, and the machine-like patterns fade until the text can score as human. The detector measures the text in front of it, not its history."
+        },
+        {
+          "title": "What to do about a high score on your own writing",
+          "body": "If your own, honestly written text scores high, that is a false positive, not a finding about you. Read the marked sentences, and if they read as yours, treat the score as a quirk of the method."
+        }
+      ]
+    },
+    {
+      "id": "what-this-tool-checks",
+      "title": "What this tool checks, and its limits",
+      "body": "The checker gives you two layers of result. An overall AI probability for the whole text, and a mark on every sentence — likely AI, mixed, or likely human — each with its own likelihood so you can see how confident the model is per sentence. Two limits matter as much as the output. The model is English-only: paste only English text, because it does not support other languages and will not score them meaningfully. And the text is processed in your browser, not uploaded to a server: the detection request never leaves your machine, which is why the tool needs no account and why nothing you paste is stored by the site.",
+      "items": [
+        {
+          "title": "The overall probability",
+          "body": "One 0–100 number describing how machine-like the whole text reads to the model."
+        },
+        {
+          "title": "The sentence marks",
+          "body": "Every sentence gets one of three labels — likely AI, mixed or likely human — plus its own likelihood figure."
+        },
+        {
+          "title": "The language limit",
+          "body": "English text only. Other languages are not supported by the model."
+        },
+        {
+          "title": "The privacy limit, in your favour",
+          "body": "Processing happens in the browser, so your text is not uploaded anywhere."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example on the sample text",
+      "body": "The clearest way to see how do AI detectors work in practice is to run one check end to end. The home page tool loads two sample texts from buttons above the box; this walkthrough uses one of them, and takes under a minute."
+    },
+    {
+      "id": "reading-your-result",
+      "title": "How to read your result, and what to do next",
+      "body": "Read the overall probability first: it tells you whether the text, as a whole, leans machine-like or human to this model. Then read the sentence marks, because they matter more than the headline number for mixed writing — a text assembled from several sources, or drafted with AI help and rewritten, rarely leans one way throughout. Look for the sentences marked likely AI and ask whether they sound like the writer whose name is on the work.",
+      "items": [
+        {
+          "title": "Treat a high score as a prompt to re-read",
+          "body": "A high score is a signal, not a verdict. It earns the text a closer reading of the marked sentences — nothing more, and it should never be quoted on its own as proof."
+        },
+        {
+          "title": "Trust the sentence marks on mixed texts",
+          "body": "When the overall number sits in the middle, the per-sentence labels carry the real information: which passages read machine-like, which read human."
+        },
+        {
+          "title": "Compare against a known baseline",
+          "body": "Running a second text you know was written by the same person gives you a baseline, so a high score on one piece can be judged against that writer's normal score."
+        },
+        {
+          "title": "Run your own check",
+          "body": "The tool is on the [home page](/#tool): free, no sign-up, and it runs in your browser, so you can paste your text and see the overall probability and sentence marks for yourself in seconds."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why do different AI detectors give different scores for the same text?",
+      "answer": "Because each detector is a different model, trained on different examples of human and generated writing, and each weighs signals like predictability and sentence variation in its own way. The scores are signals, not verdicts, and disagreement between tools is one more reason to read the marked sentences instead of trusting any single number."
+    },
+    {
+      "question": "Is there a limit on how much text I can check?",
+      "answer": "You can paste up to 5,000 words of English per check, and a counter under the box shows how much room is left."
+    },
+    {
+      "question": "How long does a check take?",
+      "answer": "The first run downloads the model to your browser, which takes the longest; after that, a typical essay of around 2,000 words scores in a few seconds."
+    },
+    {
+      "question": "Who built the detection model?",
+      "answer": "It is an open-source RoBERTa model released under the Apache-2.0 license and trained to distinguish human writing from chatbot writing. It is not built by OpenAI, GPTZero or any commercial detector company."
+    }
+  ]
+}

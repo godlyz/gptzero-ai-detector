@@ -4,7 +4,33 @@ import type { NativeRouteProps } from "./registry";
 import { ReadingPage } from "./ReadingPage";
 import { uiStringsFor } from "@/lib/ui-strings";
 
-export function GptzeroPage(props: NativeRouteProps) { return <ReadingPage {...props} />; }
+export function GptzeroPage(props: NativeRouteProps) {
+  return (
+    <ReadingPage {...props}>
+      <div className="ss-container">
+        <p className="aid-related">
+          Curious what the score is actually measuring? Read <a className="aid-link" href="/how-it-works/">how AI detectors work</a> — the signals, the probability and a worked example you can rerun.
+        </p>
+      </div>
+    </ReadingPage>
+  );
+}
+export function HowItWorksPage(props: NativeRouteProps) {
+  return (
+    <ReadingPage
+      {...props}
+      actions={
+        <div className="aid-page-ctas">
+          {props.content.ctas.map((cta) => (
+            <a key={cta.href} className={cta.primary ? "aid-btn aid-btn-primary" : "aid-btn aid-btn-quiet"} href={cta.href}>
+              {cta.label}
+            </a>
+          ))}
+        </div>
+      }
+    />
+  );
+}
 export function ContactPage({ content, ...rest }: NativeRouteProps) {
   const ui = uiStringsFor();
   const topic = content.sections.find((s) => s.id === "what-to-write");
