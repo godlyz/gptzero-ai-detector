@@ -1,0 +1,156 @@
+{
+  "title": "GPTZero vs ZeroGPT: Which AI Detector Should You Use?",
+  "description": "GPTZero and ZeroGPT compared: the detection signals each reads, how their free checks differ, sentence-level feedback, supported languages and pricing approach — and how to interpret any result, plus a free checker that runs in your browser.",
+  "h1": "GPTZero vs ZeroGPT",
+  "heroText": "GPTZero and ZeroGPT are the two names that come up most when people start comparing AI detectors. Both take pasted text, read it for signs of AI generation and return sentence marks with one overall score. The differences that actually matter are what each check shows you, what languages it reads and what a paid plan adds — not any single number either one prints.",
+  "ctas": [
+    {
+      "label": "Try the free checker",
+      "href": "/#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-each-tool-is",
+      "title": "What each tool is",
+      "body": "Both are commercial web detectors, and neither is connected to this site. Beyond that shared shape, they aim at slightly different people.",
+      "items": [
+        {
+          "title": "GPTZero",
+          "body": "A detector built by a company and aimed mostly at teachers and institutions. Its free web check scores a pasted text, and its paid plans add batch upload, saved files and team features for marking many documents at once. Its technology page says the model is trained to detect output from ChatGPT, GPT-4, Google Gemini, Llama and newer models. The site's [GPTZero guide](/gptzero/) walks through a full check step by step."
+        },
+        {
+          "title": "ZeroGPT",
+          "body": "A detector run as a website: you paste text, press a button and get an overall AI-percentage figure with the sentences it judged AI-looking highlighted. Free checks run in the browser, and paid plans add longer texts, faster processing and API access for people who want to build the check into their own software."
+        },
+        {
+          "title": "The free checker on this site",
+          "body": "An open-source model runs in your browser on your own device: paste English text, press Detect AI, and every sentence is underlined as likely AI, mixed or likely human, with one overall probability from 0 to 100. There is no sign-up, the text is never uploaded, and Download report saves the marked result."
+        }
+      ]
+    },
+    {
+      "id": "how-free-checks-differ",
+      "title": "How their free checks differ",
+      "body": "All three let you check a text without paying first. The differences worth caring about are the shape of the check, not the headline numbers."
+    },
+    {
+      "id": "free-checks-table",
+      "title": "The free checks side by side",
+      "body": "A quick way to see where each one fits:",
+      "table": {
+        "caption": "Free use compared",
+        "columns": ["", "GPTZero", "ZeroGPT", "This site's checker"],
+        "rows": [
+          {
+            "cells": ["Where it runs", "On the company's site", "On the company's site", "In your browser, offline after setup"]
+          },
+          {
+            "cells": ["Sign-up", "An account unlocks the most from the free tier", "No account for a basic check", "None — open the page and check"]
+          },
+          {
+            "cells": ["Text leaves your device", "Text leaves your device", "Text stays on your device, never uploaded"]
+          },
+          {
+            "cells": ["Sentence-level feedback", "Yes, with highlighted sentences", "Yes, with highlighted sentences", "Yes — every sentence underlined in three colours"]
+          },
+          {
+            "cells": ["Languages", "Reads English best", "Advertises several languages", "English only"]
+          },
+          {
+            "cells": ["Saved output", "Reports on paid plans", "Reports and API on paid plans", "Download report, free"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sentence-level-vs-overall",
+      "title": "Sentence-level feedback vs one overall score",
+      "body": "Every detector here ends at the same two outputs: marks on individual sentences and one total figure for the whole text. Read them in that order. The sentence marks are the part you can act on — they show which paragraph to reread, or where a draft you wrote yourself got flagged. The overall percentage is built from those sentence scores, so a few marked sentences in mostly human text give a middling total; it is the number to read first and the one to trust least. Two detectors can disagree on the same text because each model weighs different signals — repetition, predictability, sentence variety (burstiness) — so a GPTZero score, a ZeroGPT score and this checker's marks on the same paragraph rarely match exactly. When they disagree, neither is automatically wrong: run a third check, and read the sentences rather than arguing with the total."
+    },
+    {
+      "id": "supported-languages",
+      "title": "Supported languages",
+      "body": "GPTZero reads English best, and its documentation treats English as the primary case. ZeroGPT advertises detection across several languages beyond English. This site's checker reads English only — it says so plainly rather than guessing. Two cautions apply to all of them: detection on non-English text is less studied than detection on English, and a peer-reviewed study in the journal Patterns found that commercial detectors wrongly flagged most essays by non-native English writers as AI ([Patterns, 2023](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10382961)). A language you did not write in is exactly where a score deserves the most suspicion."
+    },
+    {
+      "id": "pricing-approach",
+      "title": "Pricing approach",
+      "body": "Both companies sell subscriptions on top of a free tier. GPTZero's paid tiers are built around volume for classrooms and teams — batch upload, more words per month, shared reports. ZeroGPT's paid tiers similarly lift the per-check limits and add API access for developers. This site is free-first: single checks stay free with no sign-up, and paid plans (saved scans, batch files, shareable reports) are coming soon — see the [pricing page](/pricing/). No account is needed to check text here, and your text never leaves your device."
+    },
+    {
+      "id": "when-to-choose-which",
+      "title": "When to choose which",
+      "body": "The honest answer is that no detector is a verdict, and the choice depends on the job in front of you.",
+      "items": [
+        {
+          "title": "Choose GPTZero when the job is institutional",
+          "body": "A whole class of essays, a department, shared reports: its batch upload and team plan are built for marking many documents at once. The site's [GPTZero guide](/gptzero/) covers a full check and what its free tier allows."
+        },
+        {
+          "title": "Try ZeroGPT when you want a fast, account-free second opinion",
+          "body": "A quick paste-and-check on someone else's server, plus a claimed read on languages beyond English. Treat its percentage the way you would treat any other detector's: as a hint to reread, not a finding."
+        },
+        {
+          "title": "Use this site's checker when privacy or simplicity is the point",
+          "body": "No sign-up, no word-count juggling for a single check, and the text is never uploaded — the open-source model runs on your device. Download report keeps a marked copy of the result."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Check your text now",
+      "body": "Whatever a comparison says, the fastest way to judge a detector is on your own writing. Paste your English text into the [free checker on the home page](/), press Detect AI, and read the sentence marks before the total."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is GPTZero more accurate than ZeroGPT?",
+      "answer": "Neither publishes an accuracy figure this site can verify, and independent studies keep finding that AI detectors — commercial ones included — are often wrong, and wrong more often for some writers than others. Test both on text you know the origin of, compare their sentence marks, and use any score as a reason to reread, not as proof."
+    },
+    {
+      "question": "Is this site affiliated with GPTZero or ZeroGPT?",
+      "answer": "No. This is an independent site run by its owner and is not affiliated with GPTZero, ZeroGPT or OpenAI. Those tools are named here only because people comparing AI detectors ask about them."
+    },
+    {
+      "question": "Do I need an account to check text here?",
+      "answer": "No. The checker on the home page is free with no sign-up and no daily count: paste up to 20,000 characters of English and press Detect AI. Your text is processed in your browser and is not uploaded or stored."
+    },
+    {
+      "question": "Can a detector score prove a student did or did not use AI?",
+      "answer": "No. A score from any detector is one signal, never evidence. It can flag writing you know is human and miss text that was edited by hand after generation. Use it to start a conversation and ask for drafts or notes instead."
+    },
+    {
+      "question": "Where can I read more about GPTZero specifically?",
+      "answer": "The site's [GPTZero guide](/gptzero/) walks through what it is, what its free plan allows, how to run a check step by step and how it differs from the free checker here."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "GPTZero vs ZeroGPT: Which AI Detector Should You Use?",
+        "description": "GPTZero and ZeroGPT compared on detection signals, free use, sentence-level feedback, supported languages and pricing approach, with a free browser-based checker as an alternative.",
+        "url": "/gptzero-vs-zerogpt/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "AI Detector",
+            "item": "/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "GPTZero vs ZeroGPT"
+          }
+        ]
+      }
+    ]
+  }
+}

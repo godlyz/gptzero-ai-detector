@@ -5,6 +5,7 @@ import { ReadingPage } from "./ReadingPage";
 import { uiStringsFor } from "@/lib/ui-strings";
 
 export function GptzeroPage(props: NativeRouteProps) { return <ReadingPage {...props} />; }
+export function GptzeroVsZerogptPage(props: NativeRouteProps) { return <ReadingPage {...props} />; }
 export function ContactPage({ content, ...rest }: NativeRouteProps) {
   const ui = uiStringsFor();
   const topic = content.sections.find((s) => s.id === "what-to-write");

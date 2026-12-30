@@ -102,6 +102,34 @@
       "lastModified": "2026-12-29"
     },
     {
+      "path": "/gptzero-vs-zerogpt/",
+      "contentKey": "gptzero-vs-zerogpt",
+      "title": "GPTZero vs ZeroGPT: Which AI Detector Should You Use? | AI Detector",
+      "description": "GPTZero and ZeroGPT compared on the detection signals each reads, how their free checks differ, sentence-level feedback, supported languages and pricing approach — and how to interpret any result.",
+      "index": true,
+      "canonical": "/gptzero-vs-zerogpt/",
+      "navLabel": "GPTZero vs ZeroGPT",
+      "role": "compare",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/gptzero-vs-zerogpt/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": null,
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
       "path": "/contact/",
       "contentKey": "contact",
       "title": "Contact AI Detector",
@@ -249,6 +277,10 @@
     {
       "label": "GPTZero Guide",
       "href": "/gptzero/"
+    },
+    {
+      "label": "GPTZero vs ZeroGPT",
+      "href": "/gptzero-vs-zerogpt/"
     },
     {
       "label": "Contact",
@@ -1362,6 +1394,10 @@
         {
           "label": "GPTZero Guide",
           "href": "/gptzero/"
+        },
+        {
+          "label": "GPTZero vs ZeroGPT",
+          "href": "/gptzero-vs-zerogpt/"
         }
       ]
     },
