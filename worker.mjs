@@ -201,6 +201,24 @@ import { handlePay } from "./backend/pay.mjs";
 import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
 import { reportPage, notFoundResponse } from "./backend/pages.mjs";
 
+// Events whose truth is the server's alone: a browser posting these is refused.
+const SERVER_ONLY_EVENTS = new Set(["checkout_started", "purchase", "refund"]);
+const hex8 = () => Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => b.toString(16).padStart(2, "0")).join("");
+// The one event helper (owner-accounts.md "Events"). New events go to the contract
+// table shipsite_events (id, name, path, props JSON text, occurred_at ISO, sid); the
+// legacy site_events rows stay as they are, never copied or retagged.
+export async function recordEvent(env, { name, path, props, sid, server = false }) {
+  if (!env.DB) return null;
+  const id = (server ? "evs_" : "evt_") + hex8();
+  await env.DB.prepare("INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid) VALUES (?, ?, ?, ?, ?, ?)")
+    .bind(id, String(name).slice(0, 80), String(path || "/").slice(0, 200), JSON.stringify(props || {}).slice(0, 4000), new Date().toISOString(), sid ? String(sid).slice(0, 100) : null)
+    .run();
+  return id;
+}
+// For the Worker's own checkout_started / purchase / refund, after the server verified them.
+export const recordServerEvent = (env, ev) => recordEvent(env, { ...ev, server: true });
+
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
@@ -220,10 +238,10 @@ export default {
     // Aggregate-only events: no identifiers are kept.
     try {
       const body = await request.json();
-      if (!body || typeof body.name !== "string" || body.name.length > 80) return new Response("bad_request", { status: 400 });
-      if (env.DB) await env.DB.prepare("INSERT INTO site_events (name, path, props, created_at) VALUES (?, ?, ?, ?)")
-        .bind(body.name, String(body.path || url.pathname).slice(0, 200), JSON.stringify(body.props || {}).slice(0, 4000), new Date().toISOString()).run();
-      return new Response(null, { status: 204 });
+      if (!body || typeof body.name !== "string" || !body.name || body.name.length > 80) return new Response("bad_request", { status: 400 });
+      // Server-only names: a browser's payment report is no payment.
+      if (SERVER_ONLY_EVENTS.has(body.name)) return new Response("server_only_event", { status: 400 });
+      await recordEvent(env, { name: body.name, path: body.path, props: body.props, sid: body.sid });      return new Response(null, { status: 204 });
     } catch {
       return new Response("bad_request", { status: 400 });
     }
