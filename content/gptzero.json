@@ -118,7 +118,7 @@
     {
       "id": "how-to-use",
       "title": "Checking a text here",
-      "body": "Paste the text into the box on the home page and press Detect AI. The checker runs in the browser, so the text is not uploaded: the first run downloads the model, about 500 MB, and after that a 2,000-word essay scores in a few seconds. Two sample texts sit above the box for trying it without pasting anything, and Clear and Undo put your own text back after a sample.",
+      "body": "Paste the text into the box on the home page and press Detect AI. The checker runs in the browser, so the text is not uploaded: the first run downloads the model, about 500 MB, and after that a 2,000-word essay scores in a few seconds. Two sample texts sit above the box for trying it without pasting anything, and Clear and Undo put your own text back after a sample. Curious what the score is built from? [How do AI detectors work?](/how-it-works/) walks through the method on a worked example.",
       "steps": [
         {
           "title": "Paste the text",

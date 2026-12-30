@@ -4,7 +4,16 @@ import type { NativeRouteProps } from "./registry";
 import { ReadingPage } from "./ReadingPage";
 import { uiStringsFor } from "@/lib/ui-strings";
 
-export function GptzeroPage(props: NativeRouteProps) { return <ReadingPage {...props} />; }
+export function GptzeroPage(props: NativeRouteProps) {
+  return (
+    <ReadingPage {...props} related={<p>Where do its scores come from? <a href="/how-it-works/">How do AI detectors work?</a> explains the method on real text.</p>} />
+  );
+}
+export function HowItWorksPage(props: NativeRouteProps) {
+  return (
+    <ReadingPage {...props} related={<p>Seen a score you want to check yourself? Our <a href="/gptzero/">GPTZero guide</a> reads one against it, and the <a href="/#tool">free AI detector</a> runs the same text in your browser.</p>} />
+  );
+}
 export function ContactPage({ content, ...rest }: NativeRouteProps) {
   const ui = uiStringsFor();
   const topic = content.sections.find((s) => s.id === "what-to-write");

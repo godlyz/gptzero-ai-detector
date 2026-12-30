@@ -1,0 +1,103 @@
+{
+  "title": "How Do AI Detectors Work? A Worked Example on Real Text",
+  "description": "What an AI detector actually measures — perplexity, burstiness, sentence-level scores — then run the same real English text through our free browser tool.",
+  "h1": "How Do AI Detectors Work?",
+  "heroText": "You want to know what a detector is actually judging before you trust a score on your own writing. Short answer: an AI detector measures how predictable each word is, how evenly the sentences vary, and how much each sentence resembles patterns common in generated text — then combines those signals into one probability. On this page you get both halves: the method explained in plain words, and a real sample text you can reproduce yourself in the [free AI detector](/) on this site, so how AI detection works is something you can see rather than take on faith.",
+  "ctas": [
+    {
+      "label": "Run the sample text yourself",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See how this compares with GPTZero",
+      "href": "/gptzero/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-detectors-measure",
+      "title": "What an AI detector measures",
+      "body": "Detectors do not read for meaning. They read for statistics. Three ideas do most of the work, and every detector — this one included — is some combination of them.",
+      "items": [
+        {
+          "title": "Perplexity: how predictable each word is",
+          "body": "Language models predict the next word from the words before it. Perplexity measures how surprised such a model is by each word in your text. Human writing surprises more often — an odd word choice, a personal aside, a rhythm that breaks the pattern. Machine writing, on average, picks the likelier word more consistently, so it reads as smoother and more predictable than a person tends to be."
+        },
+        {
+          "title": "Burstiness: how much the sentences vary",
+          "body": "People mix it up: a long winding sentence, then a short one. Generated text keeps a steadier pulse, with sentences of similar length and similar structure. Burstiness captures that variation. Low variation across a passage pushes the score toward AI; a text that alternates sharp and loose sentences pushes it toward human."
+        },
+        {
+          "title": "A sentence-level model",
+          "body": "This site's detector uses an open-source RoBERTa model (Apache-2.0 licensed) that reads your text sentence by sentence and marks each one as likely AI, mixed or likely human. Those sentence marks are then combined into a single overall AI probability on a 0–100 scale for the whole text. The model is documented, and the page that carries it states its source and license openly, so you are not guessing what produced the number."
+        }
+      ]
+    },
+    {
+      "id": "probability-not-verdict",
+      "title": "Why the result is a probability, not a verdict",
+      "body": "Every number on this page and in the tool is a likelihood signal, not a finding about who wrote your text. The overall score answers one narrow question: how closely does this passage match the statistical patterns the model associates with generated writing? It cannot know whether a person typed the words, whether a person heavily edited them, or whether a person writes in a plain, even style. Those questions live outside the model.\n\nThat is why the tool prints the sentence marks alongside the overall probability. The overall number summarizes the passage; the sentence marks show where the signal comes from, and that is the part a reader can actually check against their own knowledge. Read the score as one input to a judgment you make — next to what you know about the writer, the assignment and the draft — never as the judgment itself."
+    },
+    {
+      "id": "false-positives",
+      "title": "Where false positives come from",
+      "body": "The mistakes run in both directions, and knowing the causes tells you which results to double-check.\n\nA false positive — human text scored as AI — comes from human prose that happens to be smooth and predictable: formulaic writing, careful technical or academic prose, a simple summary in short even sentences. The detector is not wrong about the patterns; the patterns just also occur in writing people produce on purpose. If you know a text is yours and it scores high, that is a false positive, not proof of AI use.\n\nA false negative — AI text scored as human — comes from the other side: heavily edited AI output, or text from a newer model than the ones the training data emphasized, can shed the very patterns the model looks for. Editing changes perplexity and burstiness, and enough editing makes generated text look hand-written to a statistical model, because in a real sense it now partly is.\n\nThe home page tool shows its limitations note with every result for exactly this reason: run your text there and read the caveats next to the score, not just the score."
+    },
+    {
+      "id": "english-only-browser",
+      "title": "What this tool checks, and its English-only limit",
+      "body": "Three boundaries define the tool, stated plainly:\n\n**It runs entirely in your browser.** The model downloads to your device and scores the text there. The text is never uploaded — no detection request leaves your machine, and you can verify that yourself in your browser's developer tools by watching the network tab while a check runs. Free, no signup, and you can run it as many times as you like.\n\n**It accepts pasted English text only.** No file uploads, no other languages. That boundary is inherited from the open-source model itself, which was trained on English; running it on other languages would produce numbers nobody can vouch for, so the tool declines rather than pretend. If you need a second opinion from a server-based detector on English text, our [GPTZero guide](/gptzero/) explains what that service offers and where its free plan stops."
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example on a real editable text",
+      "body": "This is the same sample text the home page tool ships with, reproduced in full so you can copy it, edit it, or simply paste it back into the tool and reproduce the result:",
+      "items": [
+        {
+          "title": "The sample text",
+          "body": "Every autumn, the same question arrives in my inbox: when should I repot the monstera? The honest answer is that most monsteras forgive a late repotting, but they punish a rushed one. Wait until the roots circle the drainage holes, choose a pot only slightly wider than the last, and resist the urge to fertilize immediately. A plant that has just been moved is already doing difficult work. Give it a few quiet weeks, water when the top inch of soil dries out, and it will reward your patience with one of those fenestrated leaves people post photographs of.\n\nCopy this passage into the tool on the home page and press Detect AI. You will get an overall AI probability for the passage as a whole, and beneath it each sentence coloured as likely AI, mixed or likely human."
+        },
+        {
+          "title": "What to look at in the result",
+          "body": "Start with the overall probability, then drop to the sentence marks. Notice how a conversational aside like \"the honest answer is\" or an irregular clause like \"one of those fenestrated leaves people post photographs of\" tends to read as less machine-like than a tidy instruction sentence such as \"choose a pot only slightly wider than the last.\" That contrast is perplexity and burstiness made visible: the even, instructional sentences carry the AI-like signal, and the surprises carry the human-like one."
+        },
+        {
+          "title": "Then edit it and run it again",
+          "body": "Change one sentence — make it longer and stranger, or flatten it into plain instructions — and run the check again. Watching which sentence marks move is the fastest way to understand what the model is actually measuring, because you made the change yourself and you know exactly which variable you touched."
+        }
+      ]
+    },
+    {
+      "id": "reading-your-result",
+      "title": "How to read your result and what to do next",
+      "body": "A practical order for reading any result from this tool:\n\n1. **Read the overall probability first**, just to orient yourself — roughly how much of the passage carries an AI-like signal.\n2. **Trust the sentence marks more than the overall number.** The marks show where the signal lives, and a specific claim about specific sentences is something you can actually evaluate by rereading them.\n3. **For mixed writing, ask why each flagged sentence was flagged.** Is it genuinely flat and even, or just careful? Formal instructions, definitions and lists flag often; vivid, irregular sentences rarely do.\n4. **Treat a surprising score as a prompt to reread the draft, never as the sole basis for a judgment.** If your own writing scores high, reread the flagged sentences and decide whether they sound like you — then trust that decision over the number.\n\nWhat to do next depends on which side you are on. Writers and editors: revise the flagged sentences for rhythm and specificity, not to defeat a detector, but because they are the sentences a human reader would also find dull. Teachers: use the sentence marks as the start of a conversation about the draft, not as an accusation. And if you are weighing this tool against a server-based one, the [GPTZero page](/gptzero/) covers its free limits and what changes when text is scored off-device."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What are perplexity and burstiness, in plain words?",
+      "answer": "Perplexity is how predictable each next word is to a language model: machine text picks likely words more consistently, human text surprises more. Burstiness is how much sentence length and structure vary across a passage: people mix long and short sentences, generated text keeps a steadier rhythm. Low perplexity and low burstiness together push a score toward AI."
+    },
+    {
+      "question": "Does a high score prove AI wrote the text?",
+      "answer": "No. A high score means the passage matches statistical patterns associated with generated writing. Those patterns also appear in formulaic, careful or very simple human prose, which is why a high score on text you know is yours is a false positive. No detector output, on its own, proves anything about authorship."
+    },
+    {
+      "question": "Why do different detectors give different scores for the same text?",
+      "answer": "Each detector is built from a different model, trained on different data, combining perplexity, burstiness and classifier signals in its own way. Two reasonable detectors can disagree by a wide margin on the same passage, especially on short texts or heavily edited AI writing. Comparing scores across tools tells you about the tools, not the text."
+    },
+    {
+      "question": "Is my text uploaded anywhere when I check it here?",
+      "answer": "No. The model runs entirely in your browser, so the text never leaves your device. You can confirm it yourself: open your browser's developer tools, watch the network tab while a check runs, and you will see no detection request being sent."
+    },
+    {
+      "question": "Which languages does the detector support?",
+      "answer": "English only, and pasted text only. The open-source model behind the tool was trained on English, so scores on other languages would not mean anything reliable — the tool declines them rather than show you a number nobody can stand behind."
+    },
+    {
+      "question": "Why does the tool sometimes flag a sentence I clearly wrote myself?",
+      "answer": "Because that sentence, read on its own statistics, is smooth and predictable — a plain instruction, a definition, a tidy summary. The model sees the pattern, not the author. Read the flagged sentence aloud next to its neighbours: if it sounds like you and varies from them, that flag is the false-positive pattern described above, and your own judgment outranks it."
+    }
+  ]
+}
