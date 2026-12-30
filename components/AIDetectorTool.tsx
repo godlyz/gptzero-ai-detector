@@ -41,9 +41,11 @@ export function AIDetectorTool({ ui, showSamples = true }: { ui: UiStrings; show
     return pending.current;
   }, []);
 
-  const run = useCallback(async () => {
-    if (empty) { setFailure({ kind: "empty" }); setState("error"); return; }
-    if (overLimit) { setFailure({ kind: "too_long" }); setState("error"); return; }
+  const run = useCallback(async (value?: string) => {
+    const source = value ?? text;
+    const sourceWords = wordCount(source);
+    if (sourceWords === 0) { setFailure({ kind: "empty" }); setState("error"); return; }
+    if (sourceWords > 20000) { setFailure({ kind: "too_long" }); setState("error"); return; }
     const id = ++runId.current;
     cancelled.current = false;
     setFailure(null); setResult(null); setCopied(false);
@@ -54,7 +56,7 @@ export function AIDetectorTool({ ui, showSamples = true }: { ui: UiStrings; show
       const model = await load((fraction, stage) => { if (live()) { setProgress(Math.max(fraction, 0.01)); setPhase(stage); } });
       if (!live()) return;
       setPhase("score");
-      const detection = await detect(text, model, (fraction) => { if (live()) { setProgress(0.05 + fraction * 0.95); setScored(Math.round(fraction * sentenceTotal(text))); } });
+      const detection = await detect(source, model, (fraction) => { if (live()) { setProgress(0.05 + fraction * 0.95); setScored(Math.round(fraction * sentenceTotal(source))); } });
       if (!live()) return;
       setResult(detection); setProgress(1); setPhase(null); setState("success");
     } catch (error) {
@@ -65,7 +67,7 @@ export function AIDetectorTool({ ui, showSamples = true }: { ui: UiStrings; show
       setFailure(isStop ? { kind: "stopped" } : pipeline.current ? { kind: "run" } : { kind: isScript ? "script" : "load" });
       setPhase(null); setState("error");
     }
-  }, [empty, overLimit, text, load]);
+  }, [text, load]);
 
 
   const stop = () => {
@@ -76,8 +78,9 @@ export function AIDetectorTool({ ui, showSamples = true }: { ui: UiStrings; show
 
   const applySample = (sample: (typeof SAMPLES)[number]) => {
     if (state === "working") return;
+    // A sample shows the tool's own result: load it and run the check at once.
     setPrevious(text); setText(sample.text); setResult(null); setFailure(null);
-    requestAnimationFrame(() => document.getElementById("tool-text")?.focus());
+    void run(sample.text);
   };
   const undo = () => { if (previous === null) return; setText(previous); setPrevious(null); };
   const clear = () => { if (state === "working") return; setPrevious(text); setText(""); setResult(null); setFailure(null); };
@@ -115,7 +118,7 @@ export function AIDetectorTool({ ui, showSamples = true }: { ui: UiStrings; show
             <span className="aid-count">{fmt(ui.wordCount, { count: words })}</span>
           </div>
           <textarea id="tool-text" data-tool-input="source" name="text" value={text} placeholder={ui.textPlaceholder}
-            spellCheck={false} lang="en" rows={9} onChange={(event) => { setText(event.target.value); setPrevious(null); setResult(null); setFailure(null); }} />
+            spellCheck={false} lang="en" rows={6} onChange={(event) => { setText(event.target.value); setPrevious(null); setResult(null); setFailure(null); }} />
           <div className="aid-input-foot">
             <button type="button" className="aid-quiet" onClick={clear} aria-disabled={empty || state === "working"}>{ui.clear}</button>
             {previous !== null ? <button type="button" className="aid-quiet" onClick={undo}>{ui.undo}</button> : null}
@@ -132,7 +135,7 @@ export function AIDetectorTool({ ui, showSamples = true }: { ui: UiStrings; show
               <button type="button" className="aid-secondary" onClick={stop}>{ui.stop}</button>
             </div>
           ) : (
-            <button type="button" className="ss-primary aid-detect" onClick={run} data-jtbd-action data-demo-run>
+            <button type="button" className="ss-primary aid-detect" onClick={() => run()} data-jtbd-action data-demo-run>
               {empty && !overLimit ? ui.pasteFirst : overLimit ? fmt(ui.errorTooLong, { max: 20000 }) : ui.detect}
             </button>
           )}
@@ -143,7 +146,7 @@ export function AIDetectorTool({ ui, showSamples = true }: { ui: UiStrings; show
             <div className="aid-error" role="alert">
               <strong>{failure.kind === "load" || failure.kind === "script" ? ui.errorLoadTitle : failure.kind === "stopped" ? ui.errorStopped : failure.kind === "empty" ? ui.pasteFirst : failure.kind === "too_long" ? fmt(ui.errorTooLong, { max: 20000 }) : ui.errorRunTitle}</strong>
               {failure.kind === "load" || failure.kind === "script" ? <p>{failure.kind === "script" ? `${ui.errorScript}. ${ui.errorLoadBody}` : ui.errorLoadBody}</p> : failure.kind === "run" ? <p>{ui.errorRunBody}</p> : null}
-              {failure.kind === "load" || failure.kind === "script" || failure.kind === "run" ? <button type="button" className="aid-secondary" onClick={run}>{ui.tryAgain}</button> : null}
+              {failure.kind === "load" || failure.kind === "script" || failure.kind === "run" ? <button type="button" className="aid-secondary" onClick={() => run()}>{ui.tryAgain}</button> : null}
             </div>
           ) : result ? (
             <ResultView result={result} ui={ui} copied={copied} onCopy={copy} onDownload={download} onAgain={() => { setResult(null); setState("idle"); document.getElementById("tool-text")?.focus(); }} />
@@ -158,9 +161,9 @@ export function AIDetectorTool({ ui, showSamples = true }: { ui: UiStrings; show
               <button key={sample.key} type="button" className="aid-sample" data-demo-sample={sample.key} data-shipsite-example title={ui.loadSample} onClick={() => applySample(sample)}>
                 <span>{ui[sample.titleKey]}</span>
                 <span className="aid-sample-meta">{fmt(ui.wordCount, { count: wordCount(sample.text) })}</span>
-                <span className="aid-sample-credit" data-shipsite-example-credit>{ui.sampleCredit}</span>
               </button>
             ))}
+            <span className="aid-sample-credit" data-shipsite-example-credit>{ui.sampleCredit}</span>
           </div>
         </div>
       ) : null}

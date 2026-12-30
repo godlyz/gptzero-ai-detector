@@ -25,7 +25,7 @@ export function HomePage({ content, config }: NativeRouteProps) {
           title={closing.title}
           line={closing.body}
           className="aid-closing"
-          action={<a className="aid-btn aid-btn-primary aid-closing-link" href="#tool">{ui.detect}</a>}
+          action={<a className="aid-btn aid-btn-primary aid-closing-link" href="#tool">Paste your text to detect AI</a>}
         />
       ) : null}
     </SiteShell>

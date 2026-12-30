@@ -14,7 +14,7 @@
     {
       "id": "how-it-works-brief",
       "title": "How the check works",
-      "body": "An open-source model trained on human writing and on chatbot answers loads into your browser the first time you press Detect AI (about 500 MB, so the first run takes a minute on a slow line; every later run starts at once). It reads every sentence on its own, then the whole piece. The result that appears under the button is the sentence marks first and the overall AI probability beside them, because the marks are what you can act on.",
+      "body": "An open-source model trained on human writing and on chatbot answers loads into your browser the first time you press Detect AI (about 500 MB; every later run starts at once), reads every sentence on its own, then the whole piece.",
       "items": [
         {
           "title": "Each sentence is scored",
@@ -27,17 +27,13 @@
         {
           "title": "Sentence variety counts",
           "body": "Detectors read burstiness, the mix of short and long, simple and complex sentences. Human writing tends to vary more from one sentence to the next than chatbot output does."
-        },
-        {
-          "title": "The text never leaves your device",
-          "body": "The model downloads once from Hugging Face and runs locally with WebAssembly; nothing is uploaded, and after the first load the check works offline."
         }
       ]
     },
     {
       "id": "examples",
       "title": "Reading a result",
-      "body": "The two sample buttons beside the box load real texts and run the real model, so you can see the marks before you paste anything of your own. Each sample can be undone: Undo restores the text you had before. The three shapes a result takes:",
+      "body": "The sample buttons under the box load a real text and run the real model, so you see a real result before you paste anything of your own; Undo restores the text you had before. The three shapes a result takes:",
       "steps": [
         {
           "title": "A fully drafted essay",
@@ -67,16 +63,12 @@
           "body": "Text heavily reworked by a person often reads as human. A low score does not prove that no AI was involved at any stage."
         },
         {
-          "title": "Short passages are less reliable",
-          "body": "A sentence or two gives the model little to read. Results are steadier on a paragraph or more."
-        },
-        {
-          "title": "English only",
-          "body": "The model was trained on English. Other languages give numbers you should not trust."
-        },
-        {
           "title": "Even OpenAI gave up",
           "body": "The maker of ChatGPT withdrew its own classifier for low accuracy ([OpenAI, 2023](https://openai.com/blog/new-ai-classifier-for-indicating-ai-written-text)). Treat every detector, this one included, with that in mind."
+        },
+        {
+          "title": "Short passages are less reliable",
+          "body": "A sentence or two gives the model little to read, and the model reads English only. Results are steadier on a paragraph or more."
         }
       ]
     },
@@ -84,20 +76,7 @@
       "id": "for-frequent-checks",
       "title": "Checking many texts",
       "body": "The checker is free for as many single checks as you like: up to 20,000 characters of pasted English each time, no sign-up, and Download report saves the marked result as a file. Teachers, editors and writers who work through many drafts can add saved scans, batch files and shareable reports on a paid plan (coming soon; see the [pricing page](/pricing/)).",
-      "items": [
-        {
-          "title": "Saved scans",
-          "body": "Keep a record of what you checked and when, instead of re-pasting the same text."
-        },
-        {
-          "title": "Batch checks",
-          "body": "Run up to 20 files in one go on Pro, 100 on Studio, rather than pasting them one after another."
-        },
-        {
-          "title": "Shareable reports",
-          "body": "Send a link to a result so a student, client or editor sees the same marks you saw, 50 a month on Pro and 300 on Studio."
-        }
-      ]
+      "items": []
     },
     {
       "id": "closing",

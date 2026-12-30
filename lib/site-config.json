@@ -1397,6 +1397,7 @@
     }
   ],
   "footerNote": "This is an independent site run by its owner and is not affiliated with GPTZero or OpenAI. Detector scores are a signal, never proof, and should not be used on their own to judge a writer.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1405,7 +1406,6 @@
       "payment_platform"
     ]
   },
-  "attribution": false,
   "analyticsTags": {
     "ga4": "G-D0JKVJQE1S",
     "plausible": {
