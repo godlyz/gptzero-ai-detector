@@ -255,7 +255,7 @@ export default {
     return handleSiteApi(request, env, url.pathname);
   }
   if (/^\/api\/pay\/(checkout|return|webhook|plan|portal|status)?$/.test(url.pathname) && url.pathname !== "/api/pay/") {
-    return handlePay(request, env);
+    return handlePay(request, env, url.pathname, url);
   }
   if (url.pathname === "/r/" || (url.pathname.startsWith("/r/") && url.pathname.length > 3 && !url.pathname.slice(3).includes("/"))) {
     const slug = url.pathname.slice(3).replace(/\/$/, "");
