@@ -1,0 +1,191 @@
+{
+  "title": "AI Detector False Positive: Why Human Writing Gets Flagged | AI Detector",
+  "description": "Why AI detectors falsely flag human writing, how often false positives happen, and how much to trust a detector score — including how accurate AI detectors really are.",
+  "h1": "AI Detector False Positive: Why Human Writing Gets Flagged",
+  "heroText": "If your own writing came back marked as AI, you have hit an ai detector false positive — a real and common outcome, not a glitch on your end. This guide explains why it happens, how often, and how far any single score deserves your trust.",
+  "ctas": [
+    {
+      "label": "Test your own text in the browser",
+      "href": "/#tool",
+      "primary": true
+    },
+    {
+      "label": "Read the GPTZero guide",
+      "href": "/gptzero/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-is",
+      "title": "What a false positive is",
+      "body": "A false positive is a detector scoring genuinely human writing as AI-generated. It is the mirror image of the failure people worry about more — AI text slipping through — but for a writer accused on the strength of a number, it is the more painful one. A detector never sees who typed the words; it only compares patterns in the text against patterns it learned from training data, and the two overlap far more than the marketing suggests.",
+      "items": [
+        {
+          "title": "The score is a pattern match, not a fingerprint",
+          "body": "No detector can identify an author. It estimates how similar the writing is to text it was trained to call AI."
+        },
+        {
+          "title": "A high score is a prompt to reread, not a verdict",
+          "body": "Treat the number as the start of a conversation about the text, never the end of one."
+        }
+      ]
+    },
+    {
+      "id": "why-it-happens",
+      "title": "Why human writing gets flagged",
+      "body": "Chatbots were trained on human writing, so their output sits inside the range of what people actually write — and the most careful human writing sits close to it. Detectors key on predictability: text that is even, formal and list-like scores as more AI-like, because generated prose tends to be statistically smooth. A person who writes that way gets flagged for the same reason.",
+      "items": [
+        {
+          "title": "Formal, formulaic prose",
+          "body": "Instructions, reports, academic writing and template-based copy are smooth and predictable, which is exactly what the model associates with generated text."
+        },
+        {
+          "title": "Non-native English writing",
+          "body": "Writers trained in English-as-a-second-language classrooms often produce precise, even sentences — and are flagged far more often because of it."
+        },
+        {
+          "title": "Short passages",
+          "body": "A paragraph or less gives the model little to read, so a two-sentence answer is far less reliable than a full page."
+        },
+        {
+          "title": "Heavily edited AI drafts and clean human drafts converge",
+          "body": "Once a person rewrites a draft, or a writer polishes their own, both land in the same middle territory where scores are least meaningful."
+        }
+      ]
+    },
+    {
+      "id": "how-often",
+      "title": "How often false positives happen",
+      "body": "Often enough that no school or editor should act on a score alone. The clearest published evidence is a peer-reviewed study in the journal Patterns, which found that seven commercial detectors wrongly flagged most essays by non-native English writers as AI ([Patterns, 2023](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10382961)). Even OpenAI withdrew its own AI-text classifier for low accuracy ([OpenAI, 2023](https://openai.com/blog/new-ai-classifier-for-indicating-ai-written-text)). How a specific popular tool behaves on the same question is covered in the [GPTZero guide](/gptzero/), and the fact that different detectors disagree on the same text is compared in [GPTZero vs ZeroGPT](/gptzero-vs-zerogpt/).",
+      "items": []
+    },
+    {
+      "id": "how-accurate",
+      "title": "How accurate are AI detectors, then?",
+      "body": "Accurate enough to be useful as a signal, unreliable enough to be dangerous as proof — and how accurate AI detectors are depends heavily on the text. No tool publishes a verified accuracy figure that holds across real writing. Detectors are wrong more often on some writers than others, on short passages, and on text polished by hand, so the honest answer is: read the number, then read the sentences behind it, then decide.",
+      "items": [
+        {
+          "title": "Accuracy depends on the text",
+          "body": "Longer, varied, personal writing scores more reliably than short, formal, list-like passages."
+        },
+        {
+          "title": "Two detectors rarely agree",
+          "body": "Each tool scores with its own model and thresholds, so the same passage can get 90% at one and 40% at another. That gap is a sign to read the text yourself, not that one tool is broken."
+        }
+      ]
+    },
+    {
+      "id": "how-much-to-trust",
+      "title": "How much to trust a detector score",
+      "body": "Trust it as one signal among several: useful for deciding which passage deserves a closer read, useless as evidence of who wrote anything. If your own writing scored high, keep your drafts, notes and version history — they are far stronger evidence than any percentage. How the sentence-level marks behind a score are produced is explained step by step in the [how it works guide](/how-it-works/).",
+      "items": [
+        {
+          "title": "Read the sentence marks first",
+          "body": "A middling or high total often comes from a handful of marked sentences. Reading them tells you where the number actually came from."
+        },
+          {
+          "title": "Compare against a known baseline",
+          "body": "Run a second piece you know is by the same writer. If both score similarly, the score reflects style, not authorship."
+        },
+        {
+          "title": "Keep your evidence",
+          "body": "Drafts, notes and edit history prove authorship in a way a detector score never can."
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "See it on a real text",
+      "body": "You can reproduce a false positive yourself with the real tool, not a staged screenshot. The sample buttons under the box on the home page load a real text and run the real model in your browser, so you see a genuine result before pasting anything of your own — then paste your own flagged paragraph, press Detect AI, and compare the sentence marks against the total score. Undo restores the text you had before the sample, and Clear empties the box. The checker runs entirely on your device, so your text is never uploaded.",
+      "steps": [
+        {
+          "title": "Open the home page checker",
+          "body": "Scroll to the tool in the box on the [home page](/#tool) — no sign-up and no upload."
+        },
+        {
+          "title": "Run a sample",
+          "body": "Press a sample button to load a real text and run the real model, and read the result it actually produces."
+        },
+        {
+          "title": "Paste your flagged text",
+          "body": "Replace the sample with the paragraph that was marked as AI, press Detect AI, and read the sentence marks before the total."
+        },
+        {
+          "title": "Judge the marks, not the number",
+          "body": "If the marked sentences read as your normal formal style, the score is describing your style — not proving anything about who wrote it."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Check your text and read the marks",
+      "body": "Paste your English text on the [home page](/#tool), press Detect AI, and read the sentence-level marks before trusting — or fearing — the total score."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why did an AI detector flag my writing as AI?",
+      "answer": "Because detectors score statistical patterns, not authorship. Formal, even, list-like prose matches what the model associates with generated text, so careful human writing — especially by non-native English writers — gets flagged often. It is a false positive, not a finding about you."
+    },
+    {
+      "question": "How accurate are AI detectors?",
+      "answer": "They are useful as a signal and unreliable as proof. Accuracy depends on the text: short passages, polished drafts and formal writing are where detectors go wrong most. A peer-reviewed study in Patterns found seven commercial detectors flagged most essays by non-native English writers as AI, and even OpenAI withdrew its own classifier for low accuracy."
+    },
+    {
+      "question": "How often do AI detector false positives happen?",
+      "answer": "No detector publishes a verified overall false-positive rate, and rates vary by text and by writer. The published evidence shows the problem is real and unevenly distributed: some groups of writers are flagged far more often than others, which is why a score alone should never decide an accusation."
+    },
+    {
+      "question": "Should I trust an AI detector score at all?",
+      "answer": "Trust it enough to reread the sentences it marked, and not enough to act on it alone. A high score on writing you know is yours is a false positive; a low score does not prove no AI was involved. Keep drafts and notes as your real evidence."
+    },
+    {
+      "question": "Do different AI detectors give different scores for the same text?",
+      "answer": "Yes, routinely. Each detector uses its own model and thresholds, so one can call a passage 90% AI while another says 40%. That disagreement is covered side by side in the GPTZero vs ZeroGPT guide, and it is a sign to read the text yourself rather than trust any single number."
+    },
+    {
+      "question": "What should I do if I was wrongly accused based on a detector score?",
+      "answer": "Show your drafts, notes and version history, and offer to run a second known-human sample through the same detector as a baseline. Ask that no decision rest on the score alone; most schools and editors already treat it that way."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://site.example/ai-detector-false-positive/#article",
+        "headline": "AI Detector False Positive: Why Human Writing Gets Flagged",
+        "description": "Why AI detectors falsely flag human writing, how often false positives happen, and how much to trust a detector score — including how accurate AI detectors really are.",
+        "author": {
+          "@type": "Organization",
+          "name": "AI Detector",
+          "url": "https://site.example/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "AI Detector",
+          "url": "https://site.example/"
+        },
+        "mainEntityOfPage": "https://site.example/ai-detector-false-positive/",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "AI Detector",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "AI Detector False Positive",
+            "item": "https://site.example/ai-detector-false-positive/"
+          }
+        ]
+      }
+    ]
+  }\}
