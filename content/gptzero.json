@@ -141,7 +141,7 @@
     {
       "id": "gptzero-vs-this-tool",
       "title": "GPTZero and this checker",
-      "body": "The two tools answer the same question with different trade-offs. GPTZero handles files and class sets and scores on its servers; this checker takes pasted English only but never sends the text anywhere, and its free use has no monthly allowance.",
+      "body": "The two tools answer the same question with different trade-offs. GPTZero handles files and class sets and scores on its servers; this checker takes pasted English only but never sends the text anywhere, and its free use has no monthly allowance. Weighing two detectors against each other instead? See [gptzero vs zerogpt](/gptzero-vs-zerogpt/).",
       "table": {
         "caption": "GPTZero compared with the free AI detector on this site",
         "columns": [
