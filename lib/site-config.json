@@ -154,6 +154,32 @@
       "lastModified": "2026-12-29"
     },
     {
+      "path": "/ai-detector-false-positive/",
+      "contentKey": "ai-detector-false-positive",
+      "title": "AI Detector False Positives: Why Human Writing Gets Flagged",
+      "description": "Why AI detectors flag human writing as AI-generated, how often false positives happen, and how accurate AI detector scores really are.",
+      "index": true,
+      "canonical": "/ai-detector-false-positive/",
+      "navLabel": "False Positives Guide",
+      "role": "compare",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/ai-detector-false-positive/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
       "path": "/contact/",
       "contentKey": "contact",
       "title": "Contact AI Detector",
