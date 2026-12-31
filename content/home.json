@@ -81,7 +81,7 @@
     {
       "id": "closing",
       "title": "Check your text now",
-      "body": "Paste your English text in the box, press Detect AI, and read the sentence marks before the total."
+      "body": "Paste your English text in the box, press Detect AI, and read the sentence marks before the total. Wondering how one detector's score compares with another's? A side-by-side of two of them is in [gptzero vs zerogpt](/gptzero-vs-zerogpt/)."
     }
   ],
   "faq": [
