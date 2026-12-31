@@ -209,7 +209,7 @@
     {
       "id": "false-positives",
       "title": "Reading a score",
-      "body": "No detector, GPTZero included, can prove who wrote a text. A high score means the model found patterns it associates with generated writing; a low one means it did not. Both tools mark formal, list-like human writing as more AI-like and miss lightly edited output from a newer model, so a score is a reason to read the passage again, not a verdict.",
+      "body": "No detector, GPTZero included, can prove who wrote a text. A high score means the model found patterns it associates with generated writing; a low one means it did not. Both tools mark formal, list-like human writing as more AI-like and miss lightly edited output from a newer model, so a score is a reason to read the passage again, not a verdict. Why human writing gets flagged, how often, and how far a score can be trusted are covered in the [AI detector false positive guide](/ai-detector-false-positive/).",
       "items": [
         {
           "title": "Use it as a signal",

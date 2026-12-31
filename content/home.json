@@ -52,7 +52,7 @@
     {
       "id": "limitations",
       "title": "What the score can and cannot tell you",
-      "body": "The percentage is one signal, never proof. A peer-reviewed study in the journal Patterns found that seven commercial detectors wrongly flagged most essays by non-native English writers as AI ([Patterns, 2023](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10382961)).",
+      "body": "The percentage is one signal, never proof. A peer-reviewed study in the journal Patterns found that seven commercial detectors wrongly flagged most essays by non-native English writers as AI ([Patterns, 2023](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10382961)). Why human writing gets flagged, how often that happens, and how far to trust a score are explained in the [AI detector false positive guide](/ai-detector-false-positive/).",
       "items": [
         {
           "title": "Human text can score high",
