@@ -9,6 +9,9 @@ import "./frame.css";
 import "./globals.css";
 import assets from "../lib/static-assets.json";
 import Analytics from "../components/Analytics";
+// Site-owned production loaders for the analytics ids the build's kit misses
+// (Microsoft Clarity): mounted once, below, beside the kit's <Analytics />.
+import ProductionAnalytics from "../lib/production-analytics-tags";
 
 // The prebuild names only local files that exist. Next's own app/icon and
 // app/apple-icon files still work when the list is empty or not generated yet.
@@ -33,6 +36,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <>
       {children}
       <Analytics />
+      <ProductionAnalytics />
     </>
   );
 }
