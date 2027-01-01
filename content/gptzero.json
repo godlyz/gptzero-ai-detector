@@ -213,7 +213,7 @@
       "items": [
         {
           "title": "Use it as a signal",
-          "body": "Read the sentences marked likely AI and decide whether they read as the writer's own."
+          "body": "Read the sentences marked likely AI and decide whether they read as the writer's own; careful, formal writing that is entirely the author's can be an [ai detector false positive](/ai-detector-false-positive/)."
         },
         {
           "title": "Check a second text",
