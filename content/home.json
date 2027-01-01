@@ -56,7 +56,7 @@
       "items": [
         {
           "title": "Human text can score high",
-          "body": "Formulaic, careful or simple prose looks machine-like to every detector. A high score on writing you know is yours is a false positive, not a finding."
+          "body": "Formulaic, careful or simple prose looks machine-like to every detector. A high score on writing you know is yours is an [ai detector false positive](/ai-detector-false-positive/), not a finding."
         },
         {
           "title": "Edited AI text can score low",
