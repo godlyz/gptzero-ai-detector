@@ -202,7 +202,10 @@ import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
 import { reportPage, notFoundResponse } from "./backend/pages.mjs";
 
 // Events whose truth is the server's alone: a browser posting these is refused.
-const SERVER_ONLY_EVENTS = new Set(["checkout_started", "purchase", "refund"]);
+const SERVER_ONLY_EVENTS = new Set([
+  "checkout_started", "checkout_completed", "checkout_expired", "payment_failed",
+  "purchase", "refund", "paid_task",
+]);
 const hex8 = () => Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => b.toString(16).padStart(2, "0")).join("");
 // The one event helper (owner-accounts.md "Events"). New events go to the contract
 // table shipsite_events (id, name, path, props JSON text, occurred_at ISO, sid); the
