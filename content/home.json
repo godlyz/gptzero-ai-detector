@@ -22,7 +22,7 @@
         },
         {
           "title": "One overall probability",
-          "body": "The sentence scores combine into a single AI probability for the full text, from 0 to 100. That is the number to read first and the one to trust least."
+          "body": "The sentence scores combine into a single AI probability for the full text, from 0 to 100. That is the number to read first and the one to trust least. A fuller answer to [how do ai detectors work](/how-it-works/) is in the guide: what the model reads, how each mark is set and how the total is built."
         },
         {
           "title": "Sentence variety counts",
